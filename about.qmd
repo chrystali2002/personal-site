@@ -5,7 +5,7 @@ toc: true
 
 ## Research Profile
 
-I am a climate scientist and physical geographer interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.
+I am an atmospheric/climate scientist interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.
 
 To address these questions, I integrate Earth system modeling, climate projections, geospatial analysis, remote sensing, statistical methods, and machine learning. My work spans scales from local landscapes to continental systems and draws on tools including RegCM4, WRF, WRF-Hydro, the Community Land Model, CMIP6, and CORDEX-CORE ensembles. Across my research, I seek to combine physical understanding with quantitative analysis to better understand climate extremes, land-atmosphere interactions, and environmental change.
 
@@ -89,10 +89,10 @@ early teaching roles at FUTA and Elizade University — is available in my
   Technology, Akure (FUTA), Nigeria (2013–2016). Thesis: *Investigating Land
   Cover Types for Mitigating Climate Change Impacts in West Africa*. Funded
   by a BMBF Doctoral Scholarship.
-- **M.Sc., Physics (Space Physics)** — FUTA, Nigeria (2010–2012)
-- **B.Tech. (Hons.), Meteorology** — FUTA, Nigeria (2001–2006)
+- **M.Tech., Physics (Space Physics)** — FUTA, Nigeria (2010–2012)
+- **B.Sc., Meteorology** — FUTA, Nigeria (2000–2006)
 
-*(See the full [coursework](coursework.qmd) for both degrees.)*
+*(Degree titles follow the U.S. credential evaluation. See the full [coursework](coursework.qmd) for both degrees.)*
 
 ## Current focus beyond research
 
