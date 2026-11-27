@@ -17,7 +17,8 @@ website:
         href: about.qmd
       - text: "Coursework"
         href: coursework.qmd
-      - section: "Work"
+      - section: "Research"
+        href: research.qmd
         contents:
           - text: "Publications"
             href: publications.qmd
@@ -27,6 +28,8 @@ website:
             href: projects.qmd
           - text: "Repositories"
             href: repositories.qmd
+      - text: "Teaching"
+        href: teaching.qmd
       - text: "Blog"
         href: blog/index.qmd
       - section: "Beyond Work"
