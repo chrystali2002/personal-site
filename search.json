@@ -11,6 +11,342 @@
     ]
   },
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "1 min\n\n\n\n\n\n\nDoes correcting irrigation in satellite soil moisture improve drought forecasts?\n\n\n\nA controlled test over US croplands, and what a null result taught me about scale.\n\n\n\n\n\n\nSep 6, 2026\n\n8 min\n\n\n\n\n\n\nWelcome to the blog\n\n\n\nWelcome to my personal website. This blog highlights research questions, experiments, and ideas that I investigate out of curiosity. Some may never become published studies, but they are still meaningful explorations that deserve to be documented. Research is something I genuinely enjoy, both professionally and as a hobby.\n\n\n\n\n\n\nSep 5, 2026\n\n1 min\n\n\n\n\n\n\nClimate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa\n\n\n\nUnpublished analysis: modeling how climate-correlated cocoa and coffee allocation may shift across West Africa through 2070.\n\n\n\n\n\n\nSep 1, 2026\n\n9 min\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Blog"
+    ]
+  },
+  {
+    "objectID": "travel.html",
+    "href": "travel.html",
+    "title": "Travel",
+    "section": "",
+    "text": "Nigeria: Abuja · Zaria · Kaduna · Lagos · Abeokuta (Ogun State) · Ibadan (Oyo State) · Osogbo (Osun State) · Enugu · Abakaliki (Ebonyi State)\nBurkina Faso\nAccra, Ghana\nCameroon\n\n\n\n\nMinas Gerais · Rio de Janeiro · Brasília · São Paulo\n\n\n\nBerlin & Munich, Germany · Switzerland · Poland (Warsaw) · Turkey (Antalya) · France · Trieste, Italy\n\n\n\nChennai, India\n\n\n\nWashington, D.C. · Atlanta, GA · Michigan · Chicago, IL · New Jersey · Virginia\n\nI will add a short story, dates, and photos to each of these once I’m able to retrieve them — turning this section into a proper travelogue rather than just a list of pins. In the meantime, what I can say is this: every one of these places has taught me something. Working and traveling across such different corners of the world — from research stations in West Africa to conference halls in Europe, from field sites in Brazil to a new life in the United States — has meant constantly encountering people whose experiences, assumptions, and ways of solving problems look nothing like my own. That exposure has shaped how I think as a scientist just as much as any dataset or model has: it’s taught me to ask better questions, hold my conclusions a little more loosely, and stay curious about perspectives I haven’t considered yet.",
+    "crumbs": [
+      "Beyond Work",
+      "Travel"
+    ]
+  },
+  {
+    "objectID": "travel.html#where-ive-been",
+    "href": "travel.html#where-ive-been",
+    "title": "Travel",
+    "section": "",
+    "text": "Nigeria: Abuja · Zaria · Kaduna · Lagos · Abeokuta (Ogun State) · Ibadan (Oyo State) · Osogbo (Osun State) · Enugu · Abakaliki (Ebonyi State)\nBurkina Faso\nAccra, Ghana\nCameroon\n\n\n\n\nMinas Gerais · Rio de Janeiro · Brasília · São Paulo\n\n\n\nBerlin & Munich, Germany · Switzerland · Poland (Warsaw) · Turkey (Antalya) · France · Trieste, Italy\n\n\n\nChennai, India\n\n\n\nWashington, D.C. · Atlanta, GA · Michigan · Chicago, IL · New Jersey · Virginia\n\nI will add a short story, dates, and photos to each of these once I’m able to retrieve them — turning this section into a proper travelogue rather than just a list of pins. In the meantime, what I can say is this: every one of these places has taught me something. Working and traveling across such different corners of the world — from research stations in West Africa to conference halls in Europe, from field sites in Brazil to a new life in the United States — has meant constantly encountering people whose experiences, assumptions, and ways of solving problems look nothing like my own. That exposure has shaped how I think as a scientist just as much as any dataset or model has: it’s taught me to ask better questions, hold my conclusions a little more loosely, and stay curious about perspectives I haven’t considered yet.",
+    "crumbs": [
+      "Beyond Work",
+      "Travel"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Christiana F. Olusegun",
+    "section": "",
+    "text": "I am a Postdoctoral Research Scholar in the Department of Earth and Environmental Sciences at Michigan State University. I study how the atmosphere, land surface, and terrestrial biosphere interact as a coupled system — and how that coupling shapes risk to agriculture, water resources, and ecosystems as the climate changes. I work across regional-to-continental Earth system models (RegCM4, WRF, WRF-Hydro, CLM), CMIP6/CORDEX-CORE ensembles, and machine learning, with a geographic focus spanning West Africa and the continental United States.\nI also teach. My courses and workshops follow one idea: students should be able to look at a sensor record or a climate projection and ask how it was measured, how certain it is, and what it means for a decision.\nMore about me →",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#what-im-working-on",
+    "href": "index.html#what-im-working-on",
+    "title": "Christiana F. Olusegun",
+    "section": "What I’m working on",
+    "text": "What I’m working on\n\nVegetation–climate coupling & compound extremes\nExploring how vegetation, climate variability, and extreme events interact across the Earth system, and how those interactions influence environmental change, climate risk, and adaptation.\nCMIP6CORDEX-COREMachine Learning\n\n\nOlusegun Python Toolkit\nAn offline, plug-and-play Python/Jupyter/ML environment (pandas, NumPy, PyTorch, TensorFlow, and more) built so members of the ASCENDE Network with limited internet access can complete climate-relevant coding exercises.\nPythonOpen SourceOffline-first\nView on GitHub →\n\n\nASCENDE Network\nA global, women-centered mentorship community connecting early-career climate scientists across Africa, Europe, and North America through monthly virtual hangouts.\nCommunityMentorship\nVisit the site →",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#latest-from-the-blog",
+    "href": "index.html#latest-from-the-blog",
+    "title": "Christiana F. Olusegun",
+    "section": "Latest from the blog",
+    "text": "Latest from the blog\n\nWelcome to the blog\nDoes correcting irrigation in satellite soil moisture improve drought forecasts?\nClimate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am an atmospheric/climate scientist interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.\nTo address these questions, I integrate Earth system modeling, climate projections, geospatial analysis, remote sensing, statistical methods, and machine learning. My work spans scales from local landscapes to continental systems and draws on tools including RegCM4, WRF, WRF-Hydro, the Community Land Model, CMIP6, and CORDEX-CORE ensembles. Across my research, I seek to combine physical understanding with quantitative analysis to better understand climate extremes, land-atmosphere interactions, and environmental change.\nWhat motivates me most is the opportunity to transform complex climate data into knowledge that supports better decisions. Whether studying drought, heat extremes, hydrological change, land-cover dynamics, or agricultural systems, I am driven by questions that connect rigorous climate science with real-world environmental challenges and opportunities for adaptation and resilience.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#research-profile",
+    "href": "about.html#research-profile",
+    "title": "About",
+    "section": "",
+    "text": "I am an atmospheric/climate scientist interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.\nTo address these questions, I integrate Earth system modeling, climate projections, geospatial analysis, remote sensing, statistical methods, and machine learning. My work spans scales from local landscapes to continental systems and draws on tools including RegCM4, WRF, WRF-Hydro, the Community Land Model, CMIP6, and CORDEX-CORE ensembles. Across my research, I seek to combine physical understanding with quantitative analysis to better understand climate extremes, land-atmosphere interactions, and environmental change.\nWhat motivates me most is the opportunity to transform complex climate data into knowledge that supports better decisions. Whether studying drought, heat extremes, hydrological change, land-cover dynamics, or agricultural systems, I am driven by questions that connect rigorous climate science with real-world environmental challenges and opportunities for adaptation and resilience.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "About",
+    "section": "Research Interests",
+    "text": "Research Interests\nA simple question motivates my work: how do climate variability and extreme events influence the environmental systems on which society depends?\nI investigate this question through a combination of climate modeling, remote sensing, field observations, geospatial analysis, statistical methods, and machine learning. My goal is not only to understand the processes driving environmental change, but also to produce knowledge that can inform adaptation, risk reduction, and long-term sustainability.\nKey Areas of Interest: - Climate variability and extremes - Droughts, heatwaves, compound hazards, hydroclimatic variability, and climate risk - Land-atmosphere interactions - Vegetation-climate feedbacks, land-cover change, hydrological processes, and environmental system dynamics - Environmental change and resilience - Climate impacts on agriculture, water resources, ecosystems, and human-environment systems - Climate modeling & analysis — Developing and analyzing simulations using regional models (WRF, RegCM4) and large ensembles (CMIP6, CORDEX-CORE) for robust geospatial diagnostics - Geospatial and Earth system science - Climate modeling, remote sensing, GIScience, machine learning, and large-scale environmental data analysis - Climate data science — Leveraging Python, R, and MATLAB, alongside geospatial tools (ArcGIS, ArcPy), for processing and analyzing large-scale atmospheric datasets",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#research-vision",
+    "href": "about.html#research-vision",
+    "title": "About",
+    "section": "Research Vision",
+    "text": "Research Vision\nMy long-term goal is to build an interdisciplinary research program that advances understanding of how climate variability, compound extremes, and land-surface change interact across environmental systems. I am particularly interested in developing approaches that combine Earth system science, geospatial analytics, and emerging data-driven methods to improve climate-risk assessment and support adaptation in a rapidly changing world.   What excites me most is translating climate science into actionable knowledge. Whether for agricultural systems, water-resource management, ecosystem stewardship, or climate adaptation planning, I aim to produce research that not only advances scientific understanding but also supports informed decision-making. I am equally passionate about mentoring students, building collaborative research communities, and helping prepare the next generation of scientists to address complex environmental challenges.",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#current-position",
+    "href": "about.html#current-position",
+    "title": "About",
+    "section": "Current Position",
+    "text": "Current Position\nPostdoctoral Research Scholar Department of Earth & Environmental Sciences, Michigan State University January 2024 – Present\nLead research integrating climate and hydrological data for agricultural and environmental modeling across local, regional, and global scales using CMIP6 and CORDEX simulations. Apply machine learning, geospatial analysis, and climate data science to investigate climate hazards and environmental risk. Develop scalable computational frameworks for analyzing large climate and Earth-system datasets. Convening Chair, AGU 2026 Session: AI-Ensemble Modeling of Weather Extremes on Agricultural Production Systems. Co-convened AGU sessions on African hydrology and hydroclimatology in three consecutive years (AGU24, AGU25, and AGU26).",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#academic-path",
+    "href": "about.html#academic-path",
+    "title": "About",
+    "section": "Academic path",
+    "text": "Academic path\n\nWest African Science Service Center on Climate Change and Adapted Land Use (WASCAL) — Akure, Nigeria Research Fellow & Co-Principal Investigator · January 2021 – December 2024\nCo-led the BMBF-funded CONCERT project on greenhouse gas emissions and mitigation under climate and land-use change in West Africa, using a coupled WRF/WRF-Hydro Earth system model alongside eddy-covariance flux measurements. Taught postgraduate courses in statistical meteorology, hydrological modeling, and natural hazard assessment.\n\n\nUniversity of Warsaw, Institute of Geophysics — Warsaw, Poland Visiting Scientist / Technical Specialist · August 2021 – March 2022\nAir quality assessment using field measurements, lidar remote sensing (ADR-PollyXT), and data-driven analytical approaches.\n\n\nKarlsruhe Institute of Technology (KIT — IMK-IFU) — Garmisch-Partenkirchen, Germany Postdoctoral Research Scholar · September 2016 – September 2017\nProduced high-resolution WRF (12 km) and CLM climate simulations for the WASCAL project. Key contributor to the WASCAL ensemble dataset published in Earth System Science Data.\n\n(Full appointment history — including NASRDA, University of Cape Town, and early teaching roles at FUTA and Elizade University — is available in my CV or on ORCID.)",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\n\nPh.D., Meteorology and Climate Science — Federal University of Technology, Akure (FUTA), Nigeria (2013–2016). Thesis: Investigating Land Cover Types for Mitigating Climate Change Impacts in West Africa. Funded by a BMBF Doctoral Scholarship.\nM.Tech., Physics (Space Physics) — FUTA, Nigeria (2010–2012)\nB.Sc., Meteorology — FUTA, Nigeria (2000–2006)\n\n(Degree titles follow the U.S. credential evaluation. See the full coursework for both degrees.)",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#current-focus-beyond-research",
+    "href": "about.html#current-focus-beyond-research",
+    "title": "About",
+    "section": "Current focus beyond research",
+    "text": "Current focus beyond research\n\nFounder & Director, ASCENDE Network — a global, women-centered mentorship community connecting early-career climate scientists across Africa, Europe, and North America\nAssociate Editor, Air Quality, Atmosphere and Health (Springer Nature), 2025–present\nPeer reviewer for International Journal of Climatology, Environmental Research Letters, GeoHealth, and several other journals",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "about.html#elsewhere",
+    "href": "about.html#elsewhere",
+    "title": "About",
+    "section": "Elsewhere",
+    "text": "Elsewhere\n\nGoogle Scholar\nORCID: 0000-0001-7208-0095\nGitHub",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "coursework.html",
+    "href": "coursework.html",
+    "title": "Coursework",
+    "section": "",
+    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
+    "objectID": "coursework.html#b.sc.-meteorology-20002006",
+    "href": "coursework.html#b.sc.-meteorology-20002006",
+    "title": "Coursework",
+    "section": "",
+    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
+    "objectID": "coursework.html#m.tech.-physics-space-physics-20102012",
+    "href": "coursework.html#m.tech.-physics-space-physics-20102012",
+    "title": "Coursework",
+    "section": "M.Tech., Physics (Space Physics) — 2010–2012",
+    "text": "M.Tech., Physics (Space Physics) — 2010–2012\n\nMathematical Methods\nQuantum Mechanics\nElectrodynamics\nComputational Physics\nDigital Electronics\nAdvanced Laboratory and Technology Techniques\nPlanetary Atmosphere\nIonospheric Physics\nGeomagnetic Phenomena\nSpace Weather\nMaster’s Thesis Research Project\n\nCourse lists reflect official transcripts (WES-evaluated). Grades and credit hours are omitted here for readability; available on request.",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
+    "objectID": "grants.html",
+    "href": "grants.html",
+    "title": "Grants & Funding",
+    "section": "",
+    "text": "Grants and funded projects\n\n\n\n\n\n\n\n\n\nYears\nTitle\nFunder\nRole\nAmount\n\n\n\n\n2021–2024\nGreenhouse Gas Emissions and Mitigation in West Africa (CONCERT)\nGerman Federal Ministry of Education and Research (BMBF)\nCo-PI\n$90,000\n\n\n2013–2016\nAgri-Silviculture Impacts on Future Climate in West Africa\nGerman Federal Ministry of Education and Research (BMBF)\nPI\n$31,000\n\n\n2017–2018\nImpact of Climate Change on Tropospheric Microwave Communication in West Africa\nNational Space Research and Development Agency (NASRDA)\nPI\n$1,000\n\n\nSept–Dec 2022\nNational Evaluation of the Infrastructure and Climate Resilience Fund (ICRF)\nFederal Infrastructure and Climate Resilience Initiative\nCo-PI\n$1,000",
+    "crumbs": [
+      "Research",
+      "Grants"
+    ]
+  },
+  {
+    "objectID": "grants.html#awards-fellowships",
+    "href": "grants.html#awards-fellowships",
+    "title": "Grants & Funding",
+    "section": "Awards & fellowships",
+    "text": "Awards & fellowships\n\nWASCAL Research Fellowship, West African Science Service Center on Climate Change, 2021–2024\nGerman Federal Ministry of Education and Research (BMBF) Doctoral Scholarship, 2013–2016\nNigeria–São Tomé/Príncipe Postgraduate Scholarship Award, 2009",
+    "crumbs": [
+      "Research",
+      "Grants"
+    ]
+  },
+  {
+    "objectID": "repositories.html",
+    "href": "repositories.html",
+    "title": "Repositories",
+    "section": "",
+    "text": "Pulled live from GitHub — stars, description, and language update automatically.\n\npinnedRepos = [\n  \"Olusegun-Python-Toolkit\",\n  \"ascende-network\",\n  \"nm-app\",\n  \"conus-drought-forecasting\" \n  // add more repo names here, exactly as they appear in the GitHub URL\n]\n\n\n\n\n\n\n\nrepos = Promise.all(\n  pinnedRepos.map(name =&gt;\n    fetch(`https://api.github.com/repos/chrystali2002/${name}`).then(r =&gt; r.json())\n  )\n)\n\n\n\n\n\n\n\nhtml`${repos.map(r =&gt; `\n  &lt;div class=\"card-block\"&gt;\n    &lt;h3&gt;&lt;a href=\"${r.html_url}\" target=\"_blank\"&gt;${r.name}&lt;/a&gt;&lt;/h3&gt;\n    &lt;p&gt;${r.description ?? \"No description provided.\"}&lt;/p&gt;\n    &lt;span class=\"pill\"&gt;${r.language ?? \"—\"}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;★ ${r.stargazers_count}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;Updated ${new Date(r.updated_at).toLocaleDateString()}&lt;/span&gt;\n    ${r.homepage ? `&lt;p&gt;&lt;a href=\"${r.homepage}\"&gt;Write-up →&lt;/a&gt;&lt;/p&gt;` : \"\"}\n  &lt;/div&gt;\n`).join(\"\")}`\n\n\n\n\n\n\nIf this list doesn’t load (e.g. viewing offline), see the static project highlights instead.",
+    "crumbs": [
+      "Research",
+      "Repositories"
+    ]
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: olusegu3@msu.edu\nGitHub: @chrystali2002\nGoogle Scholar: Profile\nORCID: 0000-0001-7208-0095\n\nDepartment of Earth and Environmental Sciences, Michigan State University, East Lansing, MI 48824\nIf you’re reaching out about ASCENDE Network specifically, use ascende26@gmail.com instead.",
+    "crumbs": [
+      "Contact"
+    ]
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "All publications are listed below, most recent first. Sourced automatically from publications.bib — to add a new paper, just add a BibTeX entry to that file and re-render.\n\n\nAshfaq, M., Cavazos, T., Reboita, M. S., others, Olusegun, C. F., et al. (2021). Robust late twenty-first century shift in the regional monsoons in RegCM-CORDEX simulations. Climate Dynamics, 57(5), 1463–1488. https://doi.org/10.1007/s00382-020-05306-2\n\n\nFawole, O. G., Yusuf, N., Sunmonu, L. A., Obafaye, A., Audu, D. K., Onuorah, L., et al. (2022). Impacts of COVID-19 restrictions on regional and local air quality across selected West African cities. GeoHealth, 6(10), e2022GH000597. https://doi.org/10.1029/2022GH000597\n\n\nGessner, U., Meier, J., Sy, S., Olusegun, C. F., Hirner, A., & Thonfeld, F. (2023). Remote sensing based assessment of vegetation productivity and vegetation structure in West Africa.\n\n\nGhorbani, M. A., Olusegun, C. F., Olusola, A. O., & Abdi, E. (2024). Adaptive learning algorithms for CNN models incorporating meteorological data for precise environmental predictions.\n\n\nHeinzeller, D., Dieng, D., Smiatek, G., Olusegun, C. F., et al. (2018). The WASCAL high-resolution regional climate simulation ensemble for West Africa: Concept, dissemination and assessment. Earth System Science Data, 10(2), 815–835. https://doi.org/10.5194/essd-10-815-2018\n\n\nKlutse, N. A. B., Ajayi, V. O., Gbobaniyi, E. O., others, Olusegun, C. F., et al. (2018). Potential impact of 1.5°C and 2°C global warming on consecutive dry and wet days over West Africa. Environmental Research Letters, 13(5), 055013. https://doi.org/10.1088/1748-9326/aab37b\n\n\nKunstmann, H., Sy, S., Bliefernicht, J., Sawadogo, W., Waongo, M., Coulibaly, A., Huber García, V., Thonfeld, F., Gessner, U., Baatz, R., et al. (2025). Greenhouse gas emissions and mitigation options under climate- and land-use change in West Africa: A concerted regional modeling and observation assessment — CONCERT (final joint project report). Technische Informationsbibliothek. https://oa.tib.eu/renate/items/77184cb8-fd21-4447-b3d3-b555299fcf6f/full\n\n\nOgunjo, S. T., Fuwape, I. A., & Olusegun, C. F. (2019). Impact of large scale climate oscillation on drought in West Africa. arXiv Preprint arXiv:1901.10145.\n\n\nOgunjo, S. T., Olusegun, C. F., & Fuwape, I. A. (2022). Evaluation of monthly precipitation data from three gridded climate data products over Nigeria. Remote Sensing in Earth Systems Sciences, 5(3), 119–128.\n\n\nOgunjo, S. T., Olusola, A. O., & Olusegun, C. F. (2022). Bivariate copula modelling of precipitation and river discharge within the Niger basin. In Soil-water, agriculture, and climate change: Exploring linkages (pp. 93–106). Springer.\n\n\nOgunjo, S., Olaniyan, O., Olusegun, C. F., Kayode, F., Okoh, D., & Jenkins, G. (2022). The role of meteorological variables and aerosols in the transmission of COVID-19 during harmattan season. GeoHealth, 6(2), e2021GH000521. https://doi.org/10.1029/2021GH000521\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2023a). Potential of using floating solar photovoltaic and wind farms for sustainable energy generation in an existing hydropower station in Nigeria. Clean Technologies and Environmental Policy, 25(6), 1921–1934. https://doi.org/10.1007/s10098-023-02480-9\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2023b). Predicting river discharge in the Niger River Basin: A deep learning approach. Applied Sciences, 14(1), 12. https://doi.org/10.3390/app14010012\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2024). Trends in the spatial extent of precipitation over West Africa in the twentieth century. Recent Advances in Environmental Science from the Euro-Mediterranean and Surrounding Regions (4th Edition) (EMCEI 2022), 391–393.\n\n\nOkpalaonwuka, C., Olusegun, C. F., Olusola, A., & Ogunjo, S. (2023). Validation of MODIS AOD retrievals in West Africa: A comparison with AERONET observations. Air Quality, Atmosphere & Health, 16(10), 2085–2094. https://doi.org/10.1007/s11869-023-01391-4\n\n\nOlusegun, C. F., & Adeyewa, Z. D. (2013). Spatial and temporal variation of normalized difference vegetation index (NDVI) and rainfall in the north-east arid zone of Nigeria. Atmospheric and Climate Sciences, 3(4), 421–426. https://doi.org/10.4236/acs.2013.34043\n\n\nOlusegun, C. F., & Anwar, S. A. (2024). Simulating the potential evapotranspiration of Egypt using the RegCM4: Sensitivity to land surface and boundary layer parameterizations. Hydrology, 11(8), 121. https://doi.org/10.3390/hydrology11080121\n\n\nOlusegun, C. F., Awe, O., Ijila, I., Ajanaku, O., & Ogunjo, S. (2022). Evaluation of dry and wet spell events over West Africa using CORDEX-CORE regional climate models. Modeling Earth Systems and Environment, 8(4), 4923–4937. https://doi.org/10.1007/s40808-022-01423-5\n\n\nOlusegun, C. F., Ogunjo, S. T., & Olusola, A. (2024). West african monsoon precipitation extremes: A comparative analysis of HighResMIP CMIP6 atmosphere-only and coupled models. AGU Fall Meeting Abstracts, H11O–0889.\n\n\nOlusegun, C. F., Ogunjo, S., & Olusola, A. (2022). Detecting decadal temporal shifts in rainfall across the West African sahel during the twentieth century. Euro-Mediterranean Conference for Environmental Integration (EMCEI 2022), 395–398.\n\n\nOlusegun, C. F., Ogunjo, S., & Olusola, A. (2023). Evolution and copula modelling of drought duration and severity over Africa using CORDEX-CORE regional climate models. International Journal of Climatology, 43(8), 3629–3646. https://doi.org/10.1002/joc.8049\n\n\nOlusegun, C. F., Oguntunde, P. G., & Gbobaniyi, E. O. (2018). Simulating the impacts of tree, C3, and C4 plant functional types on the future climate of West Africa. Climate, 6(2), 35. https://doi.org/10.3390/cli6020035\n\n\nOlusegun, C. F., Ojo, O., Olusola, A., & Ogunjo, S. (2024). Solar radiation variability across Nigeria’s climatic zones: A validation and projection study with CORDEX, CMIP5, and CMIP6 models. Modeling Earth Systems and Environment, 10(1), 1423–1440. https://doi.org/10.1007/s40808-023-01848-6\n\n\nOlusegun, C. F., Olusola, A., Dembele, M., & Taye, M. T. (2024). African hydrology: Exploring trends and innovations from data to models.\n\n\nOlusegun, C. F., Olusola, A., Dembele, M., & Taye, M. T. (2025). African hydrology: Bridging data, models, and innovation for sustainable solutions.\n\n\nOlusegun, C. F., Olusola, A., Taye, M. T., Dembele, M., & Lawal, S. A. (2026). African hydroclimatology: Advances and solutions for global water security.\n\n\nOlusegun, C. F., Rabiu, A. B., Ndeda, J. O. H., & Okogbue, E. C. (2014). Trends of temperature and signature of solar activity in selected stations in Nigeria. Atmospheric and Climate Sciences, 4(2), 171–178.\n\n\nOlusegun, C. F., Sharma, P., & Basso, B. (2026). AI-ensemble modeling of weather extremes on agricultural production systems.\n\n\nOlusola, A. O., Adedeji, O., Akpoterai, L., Ogunjo, S. T., Olusegun, C. F., & Adelabu, S. (2022). Flood assessment along Lower Niger River using Google Earth Engine. In Soil-water, agriculture, and climate change: Exploring linkages (pp. 329–343). Springer.\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2023a). Imprints of large-scale oscillations on river flow in selected Canadian river catchments. EGU General Assembly Conference Abstracts, EGU–1104. https://doi.org/10.5194/egusphere-egu23-1104\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2023b). The role of teleconnections and solar activity on the discharge of tropical river systems within the Niger basin. Environmental Monitoring and Assessment, 195(4), 476. https://doi.org/10.1007/s10661-023-11073-4\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2024). Predicting rainfall onset and cessation within the West African sahel region using echo state network. Recent Advancements from Aquifers to Skies in Hydrogeology, Geoecology, and Atmospheric Sciences (MedGU 2022), 263–265.\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2025). Beyond the Flow: Multifractal clustering of river discharge across Canada using near-century data. Hydrology, 13(1), 5. https://doi.org/10.3390/hydrology13010005\n\n\nOussou, F. E., Kiese, R., Sy, S., Bliefernicht, J., Spangenberg, I., Guug, S., Schäfler-Schmid, A., Steinbrecher, R., Neidl, F., Ayamba, M., Olusegun, C. F., et al. (2026). Soil nitrous oxide and methane emissions in contrasting land use of the West African sudanian savanna. Scientific Reports, 16(1), 11398. https://doi.org/10.1038/s41598-026-36221-x\n\n\nSawadogo, W., Reboita, M. S., Faye, A., others, Olusegun, C. F., et al. (2021). Current and future potential of solar and wind energy over Africa using the RegCM4 CORDEX-CORE ensemble. Climate Dynamics, 57(5), 1647–1672. https://doi.org/10.1007/s00382-020-05377-1\n\n\nSouleymane, S. Y., Arnault, J., Bliefernicht, J., Quesada, B., Duveiller, G., Seydou, A. N. Y., Oussou, F. E., Olusegun, C. F., Fersch, B., Rummler, T., et al. (2024). Afforestation in West Africa: Potential benefits and trade-offs on regional climate extremes.\n\n\nSzczepanik, D. M., Kumala, W., Olusegun, C. F., Tetoni, E., Amiridis, V., Nicolae, D., Althausen, D., & Stachlewska, I. (2023). Long-term changes of optical properties of mineral dust and its mixtures derived from Raman polarization water vapor lidar in central Europe. Proceedings of the 30th International Laser Radar Conference (ILRC 2022), 347–353. https://doi.org/10.1007/978-3-031-37818-8_46",
+    "crumbs": [
+      "Research",
+      "Publications"
+    ]
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Olusegun Python Toolkit\nA plug-and-play offline Python/Jupyter/ML environment bundling pandas, NumPy, Matplotlib, PyTorch, TensorFlow, and more — built for users with limited internet access.\nPythonJupyterOffline-first\nView on GitHub →\n\n\nASCENDE Network\nA women-centered empowerment and mentorship community running monthly virtual hangouts, connecting entrepreneurs, professionals, and students.\nCommunityMentorship\nVisit the site →\n\n\n[Next project]\nShort description. What it does, why it matters, what tech it uses.\nTag\nLink →",
+    "crumbs": [
+      "Research",
+      "Projects"
+    ]
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "[Hobby] — a line or two on what draws you to it, how long you’ve done it\n[Hobby] — same",
+    "crumbs": [
+      "Beyond Work",
+      "Hobbies"
+    ]
+  },
+  {
+    "objectID": "hobbies.html#now",
+    "href": "hobbies.html#now",
+    "title": "Hobbies",
+    "section": "",
+    "text": "[Hobby] — a line or two on what draws you to it, how long you’ve done it\n[Hobby] — same",
+    "crumbs": [
+      "Beyond Work",
+      "Hobbies"
+    ]
+  },
+  {
+    "objectID": "hobbies.html#then",
+    "href": "hobbies.html#then",
+    "title": "Hobbies",
+    "section": "Then",
+    "text": "Then\n\n[Past hobby] — what it was, roughly when, why it faded (or didn’t, just changed form)\n[Past hobby] — same\n\nFeel free to add photos inline for any of these with ![Caption](path/to/image.jpg).",
+    "crumbs": [
+      "Beyond Work",
+      "Hobbies"
+    ]
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "",
+    "text": "Satellite soil moisture is one of the best predictors we have for how vegetation will respond to drought weeks in advance. Water in the root zone drains slowly, so today’s soil moisture carries information about next month’s plant stress. That memory is why soil moisture appears in most sub-seasonal drought forecasting systems.\nBut there is a problem in farmland. Irrigation wets the soil without rain. A satellite sees moist soil and reports no drought, while the atmosphere above is bone dry. In principle a forecasting model trained on that data learns the wrong relationship: it sees soil moisture staying high through a drought and concludes that vegetation should be fine.\nThat reasoning is widely accepted. Le et al. (2024) forecast vegetation greenness across US croplands from SMAP soil moisture, found their forecasts performed worse in irrigated than rainfed fields, and flagged irrigation contamination as a limitation worth correcting in future work.\nNobody had tested it. So I did."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-built",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-built",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "What I built",
+    "text": "What I built\nA ConvLSTM — a neural network that learns patterns across space and time at once — that forecasts vegetation drought across the water-limited croplands of the contiguous United States, 8 to 40 days ahead.\n\n\n\n\n\n\n\nFigure 1: The study domain: 3,093 cells across semi-arid US cropland, shaded by irrigated fraction from the Landsat-based Irrigation Dataset. Fifteen cells over open water lack satellite soil moisture and are excluded from the skill results, leaving 3,078 evaluated.\n\n\n\nThe inputs are SMAP Level-4 root-zone soil moisture, MODIS NIRv (a vegetation index tied closely to photosynthesis), irrigated fraction from the Landsat-based Irrigation Dataset, and three climate indices. The target is the NIRv anomaly — how far vegetation sits from normal for that place and time of year.\nTrained on 2015–2021, validated on 2022, tested on a completely held-out 2023–2024. Anomaly correlation of 0.50 averaged across lead times, 0.66 at eight days, and a 14% reduction in error against climatology, from 25% at eight days to 7% at forty.\n\n\n\n\n\n\n\nFigure 2: Forecast skill declines with lead time, as expected. Shading shows the spread across 15 random initialisations."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#the-experiment",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#the-experiment",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "The experiment",
+    "text": "The experiment\nTo test whether the irrigation correction matters, I trained the same model twice and changed exactly one thing.\nThe corrected version receives soil moisture with the irrigation signal removed: for every irrigated cell, I estimate how much wetter it is than its rainfed surroundings and subtract that excess, scaled by how much of the cell is irrigated. The uncorrected version receives the raw signal. Same architecture, same splits, same random seeds, same everything else.\nBecause the seeds are shared, the two runs are paired. The question is not “is version A better than version B on average” but “for each seed, does correcting the input change the answer?” That pairing matters more than it might seem — with only 298 training samples, the variation between random initialisations is about the same size as the effect I was looking for.\nI also scored three groups of pixels separately: irrigated cells, where the correction acts; rainfed cells, where the two versions receive identical input and any difference is pure noise; and the whole domain.\nThe rainfed group is the important one. It gives an empirical noise floor. If the difference on irrigated pixels is the same size as the difference on pixels that cannot possibly respond, there is nothing there."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#the-answer-mostly",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#the-answer-mostly",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "The answer, mostly",
+    "text": "The answer, mostly\nNothing. Across the whole domain, and across all irrigated pixels, the difference in forecast skill was indistinguishable from zero at every lead time. The rainfed control showed differences of the same magnitude — which is what you would expect if you are measuring noise.\n\n\n\n\n\n\n\nFigure 3: Change in skill from irrigation correction. Irrigated and rainfed pixels behave almost identically — and rainfed pixels receive identical input in both runs, so their difference is pure initialisation noise.\n\n\n\nThe reason turns out to be scale. The correction is small: across the full record it shifts soil moisture by 0.031 standard deviations on average, and on 54% of irrigated cell-timesteps it does nothing at all. At 9 km resolution, a cell that is 25% irrigated is still 75% rainfed by area. The irrigation signal is real, but it is diluted by everything else in the pixel."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#except-where-irrigation-dominates",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#except-where-irrigation-dominates",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "Except where irrigation dominates",
+    "text": "Except where irrigation dominates\nThen I split the irrigated pixels by how irrigated they are.\n\n\n\n\n\n\n\nFigure 4: Skill change against irrigated fraction. In cells more than half irrigated the correction helps, and the effect grows with lead time — where soil moisture matters most.\n\n\n\nIn cells where more than half the area is irrigated, the correction improves skill by 0.013 anomaly correlation at 32-day lead, with a confidence interval that excludes zero. The effect grows steadily with irrigated fraction, and grows with lead time — exactly where soil moisture contributes most to the forecast in the first place.\nI want to be careful here. I ran 35 statistical tests across leads and pixel groups, and one crossing the 0.05 threshold is roughly what chance would produce. No single number in that figure is decisive on its own.\nThe cells above 50% irrigated fraction are also concentrated in Nebraska and Kansas — 82% of them, along the Platte and in the southwest Kansas irrigation district — rather than spread across the irrigated West, where the Columbia Basin contributes none and the Salinas Valley five. This gradient therefore reflects a few regions more than a national pattern.\nWhat is harder to dismiss is the shape. The effect increases monotonically with irrigated fraction at every lead time. It increases with lead time within the most irrigated group. It is positive everywhere on irrigated pixels and flat on the control pixels that cannot respond. That coherence was predicted in advance by the dilution explanation, not discovered by staring at the table afterwards.\nSo the honest summary: the correction does not change forecasts at 9 km across a mixed landscape, and it probably does help where irrigation dominates the pixel. Both halves matter."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-would-tell-someone-repeating-this",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-would-tell-someone-repeating-this",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "What I would tell someone repeating this",
+    "text": "What I would tell someone repeating this\nFive random seeds were not enough. I first ran this with five and got two conclusions that fifteen seeds overturned. The dose-response signal was there but too noisy to trust, and a stability difference between the two models that looked convincing at five seeds evaporated at fifteen — the confidence interval on the variance ratio went from apparently meaningful to spanning 1.0. Ten more runs changed the conclusion.\nThe control group did more work than the statistics. Scoring rainfed pixels, where both models receive byte-identical input, gave a noise floor that needed no distributional assumptions. Comparing the irrigated result against that is more convincing than any p-value, and it is what let me distinguish “no effect” from “an effect hidden by wide error bars.”\nDesign the test so it can refute your own explanation. I split by irrigated fraction specifically because dilution predicts an increasing gradient. A flat response would have told me the correction simply does not matter at any intensity. Building in a way to be wrong is uncomfortable, and it is the only reason the positive finding means anything.\nA null is a result if you quantify it. “We found no effect” is not very useful. “We can rule out effects larger than 0.004–0.014 anomaly correlation” is something the next person can build on.\nCheck your inputs late, not just early. After the analysis was finished I noticed a handful of cells in Virginia sitting in a dryland domain — in a region that averages roughly four times wetter than the threshold allows. They turned out to be a symptom. The aridity map I used to define the study area had been aggregated from 30-metre pixels to 9-kilometre cells, and water appears to have been counted as zero rather than skipped. Every cell touching a coastline came out drier than it really is, in proportion to how much water was in it1. Across the whole map, cells classed as hyper-arid — a category the US barely contains — are 27 times more common within one cell of water than elsewhere.\nThat affects 46 of my 3,093 cells. Removing them raises domain-averaged skill by 0.001 — less than half the spread across random initialisations — and moves the irrigation result by 0.0001 or less; they made the model look slightly worse, not better. Only two reach an irrigated fraction above 0.15, so the irrigation comparison is essentially untouched. But I only found any of this because a figure I was making for this post plotted the domain in a way an earlier figure had not. Had I not made that figure, it would have gone unnoticed."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#where-this-goes",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#where-this-goes",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "Where this goes",
+    "text": "Where this goes\nThe obvious next step is finer resolution. Cai et al. (2026) recently produced 100 m root-zone soil moisture over US cropland, fine enough to resolve individual centre-pivot circles. If dilution is the explanation, the correction should matter there. If it still does not, dilution was the wrong story.\nThere is also a loose thread. Forecasts remain worse in irrigated cropland even after correcting the soil moisture — the gap that motivated this in the first place does not close. That suggests the problem is not contaminated soil moisture at all, but that vegetation in irrigated fields is partly decoupled from weather. A farmer’s decision to irrigate is not something any soil moisture predictor can anticipate.\nCode, processing pipeline and the per-seed results behind every figure: chrystali2002/conus-drought-forecasting."
+  },
+  {
+    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#footnotes",
+    "href": "blog/posts/irrigation-drought-forecasting/Index.html#footnotes",
+    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThe signature is multiplicative rather than additive: median departure from the local surround is −0.451 in humid neighbourhoods against −0.048 in arid ones, which is what you get from area-averaging with nodata filled as zero, not from a coordinate shift. —↩︎"
+  },
+  {
     "objectID": "blog/posts/cocoa-coffee-west-africa/index.html",
     "href": "blog/posts/cocoa-coffee-west-africa/index.html",
     "title": "Climate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa",
@@ -109,339 +445,93 @@
     "text": "Why this matters\nTaken together, the results suggest that both cocoa and arabica coffee may face increasing climate-related pressures across parts of their current production regions by late century, while climate-model uncertainty and environmental novelty become increasingly important considerations when interpreting projections. Identifying where models consistently indicate change, and where projections rely on extrapolation beyond historical climate conditions, is essential for developing robust adaptation strategies.\nBeyond the specific findings, this project demonstrates an end-to-end climate impact assessment workflow: integrating gridded agricultural data, downscaled climate projections, machine-learning models, spatial validation strategies, multi-model uncertainty analysis, and environmental novelty diagnostics. Together, these approaches provide a transparent framework for assessing projected change while clearly communicating the uncertainties associated with those projections.\nMethods, data, and results described here are unpublished. If you would like to discuss the analysis, methods, or broader workflow in more detail, feel free to get in touch."
   },
   {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "Satellite soil moisture is one of the best predictors we have for how vegetation will respond to drought weeks in advance. Water in the root zone drains slowly, so today’s soil moisture carries information about next month’s plant stress. That memory is why soil moisture appears in most sub-seasonal drought forecasting systems.\nBut there is a problem in farmland. Irrigation wets the soil without rain. A satellite sees moist soil and reports no drought, while the atmosphere above is bone dry. In principle a forecasting model trained on that data learns the wrong relationship: it sees soil moisture staying high through a drought and concludes that vegetation should be fine.\nThat reasoning is widely accepted. Le et al. (2024) forecast vegetation greenness across US croplands from SMAP soil moisture, found their forecasts performed worse in irrigated than rainfed fields, and flagged irrigation contamination as a limitation worth correcting in future work.\nNobody had tested it. So I did."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-built",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-built",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "What I built",
-    "text": "What I built\nA ConvLSTM — a neural network that learns patterns across space and time at once — that forecasts vegetation drought across the water-limited croplands of the contiguous United States, 8 to 40 days ahead.\n\n\n\n\n\n\n\nFigure 1: The study domain: 3,093 cells across semi-arid US cropland, shaded by irrigated fraction from the Landsat-based Irrigation Dataset. Fifteen cells over open water lack satellite soil moisture and are excluded from the skill results, leaving 3,078 evaluated.\n\n\n\nThe inputs are SMAP Level-4 root-zone soil moisture, MODIS NIRv (a vegetation index tied closely to photosynthesis), irrigated fraction from the Landsat-based Irrigation Dataset, and three climate indices. The target is the NIRv anomaly — how far vegetation sits from normal for that place and time of year.\nTrained on 2015–2021, validated on 2022, tested on a completely held-out 2023–2024. Anomaly correlation of 0.50 averaged across lead times, 0.66 at eight days, and a 14% reduction in error against climatology, from 25% at eight days to 7% at forty.\n\n\n\n\n\n\n\nFigure 2: Forecast skill declines with lead time, as expected. Shading shows the spread across 15 random initialisations."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#the-experiment",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#the-experiment",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "The experiment",
-    "text": "The experiment\nTo test whether the irrigation correction matters, I trained the same model twice and changed exactly one thing.\nThe corrected version receives soil moisture with the irrigation signal removed: for every irrigated cell, I estimate how much wetter it is than its rainfed surroundings and subtract that excess, scaled by how much of the cell is irrigated. The uncorrected version receives the raw signal. Same architecture, same splits, same random seeds, same everything else.\nBecause the seeds are shared, the two runs are paired. The question is not “is version A better than version B on average” but “for each seed, does correcting the input change the answer?” That pairing matters more than it might seem — with only 298 training samples, the variation between random initialisations is about the same size as the effect I was looking for.\nI also scored three groups of pixels separately: irrigated cells, where the correction acts; rainfed cells, where the two versions receive identical input and any difference is pure noise; and the whole domain.\nThe rainfed group is the important one. It gives an empirical noise floor. If the difference on irrigated pixels is the same size as the difference on pixels that cannot possibly respond, there is nothing there."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#the-answer-mostly",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#the-answer-mostly",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "The answer, mostly",
-    "text": "The answer, mostly\nNothing. Across the whole domain, and across all irrigated pixels, the difference in forecast skill was indistinguishable from zero at every lead time. The rainfed control showed differences of the same magnitude — which is what you would expect if you are measuring noise.\n\n\n\n\n\n\n\nFigure 3: Change in skill from irrigation correction. Irrigated and rainfed pixels behave almost identically — and rainfed pixels receive identical input in both runs, so their difference is pure initialisation noise.\n\n\n\nThe reason turns out to be scale. The correction is small: across the full record it shifts soil moisture by 0.031 standard deviations on average, and on 54% of irrigated cell-timesteps it does nothing at all. At 9 km resolution, a cell that is 25% irrigated is still 75% rainfed by area. The irrigation signal is real, but it is diluted by everything else in the pixel."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#except-where-irrigation-dominates",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#except-where-irrigation-dominates",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "Except where irrigation dominates",
-    "text": "Except where irrigation dominates\nThen I split the irrigated pixels by how irrigated they are.\n\n\n\n\n\n\n\nFigure 4: Skill change against irrigated fraction. In cells more than half irrigated the correction helps, and the effect grows with lead time — where soil moisture matters most.\n\n\n\nIn cells where more than half the area is irrigated, the correction improves skill by 0.013 anomaly correlation at 32-day lead, with a confidence interval that excludes zero. The effect grows steadily with irrigated fraction, and grows with lead time — exactly where soil moisture contributes most to the forecast in the first place.\nI want to be careful here. I ran 35 statistical tests across leads and pixel groups, and one crossing the 0.05 threshold is roughly what chance would produce. No single number in that figure is decisive on its own.\nThe cells above 50% irrigated fraction are also concentrated in Nebraska and Kansas — 82% of them, along the Platte and in the southwest Kansas irrigation district — rather than spread across the irrigated West, where the Columbia Basin contributes none and the Salinas Valley five. This gradient therefore reflects a few regions more than a national pattern.\nWhat is harder to dismiss is the shape. The effect increases monotonically with irrigated fraction at every lead time. It increases with lead time within the most irrigated group. It is positive everywhere on irrigated pixels and flat on the control pixels that cannot respond. That coherence was predicted in advance by the dilution explanation, not discovered by staring at the table afterwards.\nSo the honest summary: the correction does not change forecasts at 9 km across a mixed landscape, and it probably does help where irrigation dominates the pixel. Both halves matter."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-would-tell-someone-repeating-this",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#what-i-would-tell-someone-repeating-this",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "What I would tell someone repeating this",
-    "text": "What I would tell someone repeating this\nFive random seeds were not enough. I first ran this with five and got two conclusions that fifteen seeds overturned. The dose-response signal was there but too noisy to trust, and a stability difference between the two models that looked convincing at five seeds evaporated at fifteen — the confidence interval on the variance ratio went from apparently meaningful to spanning 1.0. Ten more runs changed the conclusion.\nThe control group did more work than the statistics. Scoring rainfed pixels, where both models receive byte-identical input, gave a noise floor that needed no distributional assumptions. Comparing the irrigated result against that is more convincing than any p-value, and it is what let me distinguish “no effect” from “an effect hidden by wide error bars.”\nDesign the test so it can refute your own explanation. I split by irrigated fraction specifically because dilution predicts an increasing gradient. A flat response would have told me the correction simply does not matter at any intensity. Building in a way to be wrong is uncomfortable, and it is the only reason the positive finding means anything.\nA null is a result if you quantify it. “We found no effect” is not very useful. “We can rule out effects larger than 0.004–0.014 anomaly correlation” is something the next person can build on.\nCheck your inputs late, not just early. After the analysis was finished I noticed a handful of cells in Virginia sitting in a dryland domain — in a region that averages roughly four times wetter than the threshold allows. They turned out to be a symptom. The aridity map I used to define the study area had been aggregated from 30-metre pixels to 9-kilometre cells, and water appears to have been counted as zero rather than skipped. Every cell touching a coastline came out drier than it really is, in proportion to how much water was in it1. Across the whole map, cells classed as hyper-arid — a category the US barely contains — are 27 times more common within one cell of water than elsewhere.\nThat affects 46 of my 3,093 cells. Removing them raises domain-averaged skill by 0.001 — less than half the spread across random initialisations — and moves the irrigation result by 0.0001 or less; they made the model look slightly worse, not better. Only two reach an irrigated fraction above 0.15, so the irrigation comparison is essentially untouched. But I only found any of this because a figure I was making for this post plotted the domain in a way an earlier figure had not. Had I not made that figure, it would have gone unnoticed."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#where-this-goes",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#where-this-goes",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "Where this goes",
-    "text": "Where this goes\nThe obvious next step is finer resolution. Cai et al. (2026) recently produced 100 m root-zone soil moisture over US cropland, fine enough to resolve individual centre-pivot circles. If dilution is the explanation, the correction should matter there. If it still does not, dilution was the wrong story.\nThere is also a loose thread. Forecasts remain worse in irrigated cropland even after correcting the soil moisture — the gap that motivated this in the first place does not close. That suggests the problem is not contaminated soil moisture at all, but that vegetation in irrigated fields is partly decoupled from weather. A farmer’s decision to irrigate is not something any soil moisture predictor can anticipate.\nCode, processing pipeline and the per-seed results behind every figure: chrystali2002/conus-drought-forecasting."
-  },
-  {
-    "objectID": "blog/posts/irrigation-drought-forecasting/Index.html#footnotes",
-    "href": "blog/posts/irrigation-drought-forecasting/Index.html#footnotes",
-    "title": "Does correcting irrigation in satellite soil moisture improve drought forecasts?",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nThe signature is multiplicative rather than additive: median departure from the local surround is −0.451 in humid neighbourhoods against −0.048 in arid ones, which is what you get from area-averaging with nodata filled as zero, not from a coordinate shift. —↩︎"
-  },
-  {
-    "objectID": "hobbies.html",
-    "href": "hobbies.html",
-    "title": "Hobbies",
-    "section": "",
-    "text": "[Hobby] — a line or two on what draws you to it, how long you’ve done it\n[Hobby] — same",
+    "text": "Environmental science is fundamentally an observational science. Whether measuring atmospheric conditions in the field, analyzing climate datasets, interpreting remote sensing products, or evaluating model simulations, students must learn how observations become evidence and how evidence informs decisions.\nMy own path has followed that same sequence. I began by teaching physics laboratories and meteorological instrumentation, went on to teach statistical analysis of climate data to graduate students, and now apply observations and Earth-system models to questions of water, food, and climate risk. That trajectory gives my teaching a consistent structure, the observation-to-decision cycle.\nThe observation-to-decision cycle that structures my courses, assignments, and assessments. New questions drive new observations.",
     "crumbs": [
-      "Beyond Work",
-      "Hobbies"
+      "Teaching"
     ]
   },
   {
-    "objectID": "hobbies.html#now",
-    "href": "hobbies.html#now",
-    "title": "Hobbies",
-    "section": "",
-    "text": "[Hobby] — a line or two on what draws you to it, how long you’ve done it\n[Hobby] — same",
+    "objectID": "teaching.html#teaching-philosophy",
+    "href": "teaching.html#teaching-philosophy",
+    "title": "Teaching",
+    "section": "Teaching philosophy",
+    "text": "Teaching philosophy\nI teach instruments as tools for thinking, not just as research equipment. Students learn how a sensor works, how it is calibrated and sited, how uncertain its readings are, and when its record should not be trusted. They then analyze real data with scaffolding matched to their preparation, test models against what they measured, and use the result to support or evaluate a real decision.\nI design courses backward from explicit learning outcomes and use frequent low-stakes assessment. I also replace portions of lecture with active learning, which a meta-analysis of 225 STEM studies found raises examination performance and lowers failure rates (Freeman et al., 2014). Because many of my students have had uneven access to equipment, software, and bandwidth, I build courses so that this access does not decide who succeeds. Teaching students from multiple countries, disciplinary backgrounds, and levels of quantitative preparation has reinforced for me the importance of providing multiple pathways to success while maintaining high academic expectations.\nAssessing learning. I combine laboratory notebooks, data-analysis reports, short concept checks, project presentations, reflective writing, and cumulative investigations. Together, these let students show both conceptual understanding and the ability to apply scientific methods to authentic environmental problems.",
     "crumbs": [
-      "Beyond Work",
-      "Hobbies"
+      "Teaching"
     ]
   },
   {
-    "objectID": "hobbies.html#then",
-    "href": "hobbies.html#then",
-    "title": "Hobbies",
-    "section": "Then",
-    "text": "Then\n\n[Past hobby] — what it was, roughly when, why it faded (or didn’t, just changed form)\n[Past hobby] — same\n\nFeel free to add photos inline for any of these with ![Caption](path/to/image.jpg).",
+    "objectID": "teaching.html#teaching-experience",
+    "href": "teaching.html#teaching-experience",
+    "title": "Teaching",
+    "section": "Teaching experience",
+    "text": "Teaching experience\n\nInstructional roles\n\n\n\n\n\n\n\n\nInstitution\nRole\nYears\nCourses and activities\n\n\n\n\nMichigan State University\nInvited guest lecturer\nFall 2026\nGLG 446, Sustainable Food Systems (400-level): climate variability, water availability, and crop production\n\n\nWASCAL graduate program, Akure, Nigeria\nPrimary instructor for WSC 907\n2022\nWSC 907, Statistical Methods in Meteorology and Climatology (graduate); students from multiple West African countries\n\n\nUniversity of Cape Town\nInvited guest lecturer\n2014\nRegional climate modeling and climate-change applications, final-year undergraduates\n\n\nElizade University, Dept. of Physics\nAssistant lecturer\n2012–2013\nPHY 101 and PHY 102, General Physics I and II, with laboratories\n\n\nFederal University of Technology, Akure (FUTA), Dept. of Meteorology\nTeaching assistant and laboratory instructor\n2008–2012\nAtmospheric Physics Experiment I; Instrumentation and Environmental Measurement; MCS 402 Climate Change and Variability; MCS 403 Numerical Weather Prediction; MCS 405 Remote Sensing and GIS Applications",
     "crumbs": [
-      "Beyond Work",
-      "Hobbies"
+      "Teaching"
     ]
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Olusegun Python Toolkit\nA plug-and-play offline Python/Jupyter/ML environment bundling pandas, NumPy, Matplotlib, PyTorch, TensorFlow, and more — built for users with limited internet access.\nPythonJupyterOffline-first\nView on GitHub →\n\n\nASCENDE Network\nA women-centered empowerment and mentorship community running monthly virtual hangouts, connecting entrepreneurs, professionals, and students.\nCommunityMentorship\nVisit the site →\n\n\n[Next project]\nShort description. What it does, why it matters, what tech it uses.\nTag\nLink →",
+    "objectID": "teaching.html#teaching-in-practice",
+    "href": "teaching.html#teaching-in-practice",
+    "title": "Teaching",
+    "section": "Teaching in practice",
+    "text": "Teaching in practice\n\nFrom instruments to evidence\nIn laboratory courses I independently ran sessions, demonstrated meteorological and environmental monitoring instruments, and assisted with field observations. In one laboratory, student groups measured air temperature with instruments deployed at different locations around the department building. They expected identical values but observed noticeable differences among the sensors. That surprise became the lesson: we discussed sensor siting, radiative exposure, ventilation, and measurement uncertainty. Students then compared their observations, identified likely sources of bias, and reflected on how instrument placement shapes an environmental dataset. They carried their observations through quality control, analysis, and a written scientific report, the full chain from instrument to evidence.\n\n\nMeasurement and uncertainty in introductory physics\nIn a laboratory measuring gravitational acceleration with a simple pendulum, several groups obtained different estimates of g and at first assumed their calculations were wrong. We examined the possible sources of variability together, including timing precision, length measurement, and experimental setup. Students then repeated their trials, quantified their uncertainty, and compared results statistically. Their reports shifted from focusing only on the final value toward discussing the reliability of their measurements. Teaching first-year students to treat every measurement as a value with an uncertainty laid the foundation for how I now teach atmospheric observation.\n\n\nAdapting graduate instruction to diverse learners\nAs primary instructor for the graduate course Statistical Methods in Meteorology and Climatology (WSC 907), serving students from multiple West African countries, I developed the lectures, assignments, and applied exercises around real atmospheric and climate datasets, tying each statistical method to a physical question. Early on, I noticed that students could apply statistical equations correctly but struggled to interpret the results in environmental terms. In response, I redesigned the exercises around rainfall and temperature datasets from the students’ home countries. Instead of only calculating correlations and significance levels, students had to explain what their results meant for the climate system they knew. Their reports showed stronger interpretation and greater engagement, because the data described climates they had lived in.\n\n\nPython, GIS, and environmental data analysis\nModern monitoring produces far more data than students can inspect by hand, so I teach computation as part of observation. I have designed and delivered at least five workshops in Python programming, environmental data analysis, geospatial methods, and climate-science applications for students, researchers, and practitioners, with groups of 5 to 30 participants. Many participants had limited or unreliable internet access, so I built and released an open-source toolkit: an offline, plug-and-play Python/Jupyter environment that lets learners complete climate-data exercises without a stable connection (Olusegun Python Toolkit). In one workshop, participants quality-controlled station rainfall observations, mapped spatial patterns with GIS tools, and interpreted the implications for drought monitoring and water-resource management.",
     "crumbs": [
-      "Research",
-      "Projects"
+      "Teaching"
     ]
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "All publications are listed below, most recent first. Sourced automatically from publications.bib — to add a new paper, just add a BibTeX entry to that file and re-render.\n\n\nAshfaq, M., Cavazos, T., Reboita, M. S., others, Olusegun, C. F., et al. (2021). Robust late twenty-first century shift in the regional monsoons in RegCM-CORDEX simulations. Climate Dynamics, 57(5), 1463–1488. https://doi.org/10.1007/s00382-020-05306-2\n\n\nFawole, O. G., Yusuf, N., Sunmonu, L. A., Obafaye, A., Audu, D. K., Onuorah, L., et al. (2022). Impacts of COVID-19 restrictions on regional and local air quality across selected West African cities. GeoHealth, 6(10), e2022GH000597. https://doi.org/10.1029/2022GH000597\n\n\nGessner, U., Meier, J., Sy, S., Olusegun, C. F., Hirner, A., & Thonfeld, F. (2023). Remote sensing based assessment of vegetation productivity and vegetation structure in West Africa.\n\n\nGhorbani, M. A., Olusegun, C. F., Olusola, A. O., & Abdi, E. (2024). Adaptive learning algorithms for CNN models incorporating meteorological data for precise environmental predictions.\n\n\nHeinzeller, D., Dieng, D., Smiatek, G., Olusegun, C. F., et al. (2018). The WASCAL high-resolution regional climate simulation ensemble for West Africa: Concept, dissemination and assessment. Earth System Science Data, 10(2), 815–835. https://doi.org/10.5194/essd-10-815-2018\n\n\nKlutse, N. A. B., Ajayi, V. O., Gbobaniyi, E. O., others, Olusegun, C. F., et al. (2018). Potential impact of 1.5°C and 2°C global warming on consecutive dry and wet days over West Africa. Environmental Research Letters, 13(5), 055013. https://doi.org/10.1088/1748-9326/aab37b\n\n\nKunstmann, H., Sy, S., Bliefernicht, J., Sawadogo, W., Waongo, M., Coulibaly, A., Huber García, V., Thonfeld, F., Gessner, U., Baatz, R., et al. (2025). Greenhouse gas emissions and mitigation options under climate- and land-use change in West Africa: A concerted regional modeling and observation assessment — CONCERT (final joint project report). Technische Informationsbibliothek. https://oa.tib.eu/renate/items/77184cb8-fd21-4447-b3d3-b555299fcf6f/full\n\n\nOgunjo, S. T., Fuwape, I. A., & Olusegun, C. F. (2019). Impact of large scale climate oscillation on drought in West Africa. arXiv Preprint arXiv:1901.10145.\n\n\nOgunjo, S. T., Olusegun, C. F., & Fuwape, I. A. (2022). Evaluation of monthly precipitation data from three gridded climate data products over Nigeria. Remote Sensing in Earth Systems Sciences, 5(3), 119–128.\n\n\nOgunjo, S. T., Olusola, A. O., & Olusegun, C. F. (2022). Bivariate copula modelling of precipitation and river discharge within the Niger basin. In Soil-water, agriculture, and climate change: Exploring linkages (pp. 93–106). Springer.\n\n\nOgunjo, S., Olaniyan, O., Olusegun, C. F., Kayode, F., Okoh, D., & Jenkins, G. (2022). The role of meteorological variables and aerosols in the transmission of COVID-19 during harmattan season. GeoHealth, 6(2), e2021GH000521. https://doi.org/10.1029/2021GH000521\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2023a). Potential of using floating solar photovoltaic and wind farms for sustainable energy generation in an existing hydropower station in Nigeria. Clean Technologies and Environmental Policy, 25(6), 1921–1934. https://doi.org/10.1007/s10098-023-02480-9\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2023b). Predicting river discharge in the Niger River Basin: A deep learning approach. Applied Sciences, 14(1), 12. https://doi.org/10.3390/app14010012\n\n\nOgunjo, S., Olusola, A., & Olusegun, C. F. (2024). Trends in the spatial extent of precipitation over West Africa in the twentieth century. Recent Advances in Environmental Science from the Euro-Mediterranean and Surrounding Regions (4th Edition) (EMCEI 2022), 391–393.\n\n\nOkpalaonwuka, C., Olusegun, C. F., Olusola, A., & Ogunjo, S. (2023). Validation of MODIS AOD retrievals in West Africa: A comparison with AERONET observations. Air Quality, Atmosphere & Health, 16(10), 2085–2094. https://doi.org/10.1007/s11869-023-01391-4\n\n\nOlusegun, C. F., & Adeyewa, Z. D. (2013). Spatial and temporal variation of normalized difference vegetation index (NDVI) and rainfall in the north-east arid zone of Nigeria. Atmospheric and Climate Sciences, 3(4), 421–426. https://doi.org/10.4236/acs.2013.34043\n\n\nOlusegun, C. F., & Anwar, S. A. (2024). Simulating the potential evapotranspiration of Egypt using the RegCM4: Sensitivity to land surface and boundary layer parameterizations. Hydrology, 11(8), 121. https://doi.org/10.3390/hydrology11080121\n\n\nOlusegun, C. F., Awe, O., Ijila, I., Ajanaku, O., & Ogunjo, S. (2022). Evaluation of dry and wet spell events over West Africa using CORDEX-CORE regional climate models. Modeling Earth Systems and Environment, 8(4), 4923–4937. https://doi.org/10.1007/s40808-022-01423-5\n\n\nOlusegun, C. F., Ogunjo, S. T., & Olusola, A. (2024). West african monsoon precipitation extremes: A comparative analysis of HighResMIP CMIP6 atmosphere-only and coupled models. AGU Fall Meeting Abstracts, H11O–0889.\n\n\nOlusegun, C. F., Ogunjo, S., & Olusola, A. (2022). Detecting decadal temporal shifts in rainfall across the West African sahel during the twentieth century. Euro-Mediterranean Conference for Environmental Integration (EMCEI 2022), 395–398.\n\n\nOlusegun, C. F., Ogunjo, S., & Olusola, A. (2023). Evolution and copula modelling of drought duration and severity over Africa using CORDEX-CORE regional climate models. International Journal of Climatology, 43(8), 3629–3646. https://doi.org/10.1002/joc.8049\n\n\nOlusegun, C. F., Oguntunde, P. G., & Gbobaniyi, E. O. (2018). Simulating the impacts of tree, C3, and C4 plant functional types on the future climate of West Africa. Climate, 6(2), 35. https://doi.org/10.3390/cli6020035\n\n\nOlusegun, C. F., Ojo, O., Olusola, A., & Ogunjo, S. (2024). Solar radiation variability across Nigeria’s climatic zones: A validation and projection study with CORDEX, CMIP5, and CMIP6 models. Modeling Earth Systems and Environment, 10(1), 1423–1440. https://doi.org/10.1007/s40808-023-01848-6\n\n\nOlusegun, C. F., Olusola, A., Dembele, M., & Taye, M. T. (2024). African hydrology: Exploring trends and innovations from data to models.\n\n\nOlusegun, C. F., Olusola, A., Dembele, M., & Taye, M. T. (2025). African hydrology: Bridging data, models, and innovation for sustainable solutions.\n\n\nOlusegun, C. F., Olusola, A., Taye, M. T., Dembele, M., & Lawal, S. A. (2026). African hydroclimatology: Advances and solutions for global water security.\n\n\nOlusegun, C. F., Rabiu, A. B., Ndeda, J. O. H., & Okogbue, E. C. (2014). Trends of temperature and signature of solar activity in selected stations in Nigeria. Atmospheric and Climate Sciences, 4(2), 171–178.\n\n\nOlusegun, C. F., Sharma, P., & Basso, B. (2026). AI-ensemble modeling of weather extremes on agricultural production systems.\n\n\nOlusola, A. O., Adedeji, O., Akpoterai, L., Ogunjo, S. T., Olusegun, C. F., & Adelabu, S. (2022). Flood assessment along Lower Niger River using Google Earth Engine. In Soil-water, agriculture, and climate change: Exploring linkages (pp. 329–343). Springer.\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2023a). Imprints of large-scale oscillations on river flow in selected Canadian river catchments. EGU General Assembly Conference Abstracts, EGU–1104. https://doi.org/10.5194/egusphere-egu23-1104\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2023b). The role of teleconnections and solar activity on the discharge of tropical river systems within the Niger basin. Environmental Monitoring and Assessment, 195(4), 476. https://doi.org/10.1007/s10661-023-11073-4\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2024). Predicting rainfall onset and cessation within the West African sahel region using echo state network. Recent Advancements from Aquifers to Skies in Hydrogeology, Geoecology, and Atmospheric Sciences (MedGU 2022), 263–265.\n\n\nOlusola, A., Ogunjo, S., & Olusegun, C. F. (2025). Beyond the Flow: Multifractal clustering of river discharge across Canada using near-century data. Hydrology, 13(1), 5. https://doi.org/10.3390/hydrology13010005\n\n\nOussou, F. E., Kiese, R., Sy, S., Bliefernicht, J., Spangenberg, I., Guug, S., Schäfler-Schmid, A., Steinbrecher, R., Neidl, F., Ayamba, M., Olusegun, C. F., et al. (2026). Soil nitrous oxide and methane emissions in contrasting land use of the West African sudanian savanna. Scientific Reports, 16(1), 11398. https://doi.org/10.1038/s41598-026-36221-x\n\n\nSawadogo, W., Reboita, M. S., Faye, A., others, Olusegun, C. F., et al. (2021). Current and future potential of solar and wind energy over Africa using the RegCM4 CORDEX-CORE ensemble. Climate Dynamics, 57(5), 1647–1672. https://doi.org/10.1007/s00382-020-05377-1\n\n\nSouleymane, S. Y., Arnault, J., Bliefernicht, J., Quesada, B., Duveiller, G., Seydou, A. N. Y., Oussou, F. E., Olusegun, C. F., Fersch, B., Rummler, T., et al. (2024). Afforestation in West Africa: Potential benefits and trade-offs on regional climate extremes.\n\n\nSzczepanik, D. M., Kumala, W., Olusegun, C. F., Tetoni, E., Amiridis, V., Nicolae, D., Althausen, D., & Stachlewska, I. (2023). Long-term changes of optical properties of mineral dust and its mixtures derived from Raman polarization water vapor lidar in central Europe. Proceedings of the 30th International Laser Radar Conference (ILRC 2022), 347–353. https://doi.org/10.1007/978-3-031-37818-8_46",
+    "objectID": "teaching.html#mentoring",
+    "href": "teaching.html#mentoring",
+    "title": "Teaching",
+    "section": "Mentoring",
+    "text": "Mentoring\nI have informally mentored three M.S. and two Ph.D. students in data analysis, geospatial methods, and scientific programming, and have supported graduate students and junior researchers at WASCAL, KIT, and MSU in climate modeling, statistical methods, and scientific writing. I also founded the ASCENDE Network, a global mentorship community for early-career women climate scientists with monthly virtual sessions. Since 2026 I am also an Affiliate Fellow of the Centre for Environment, Food Systems & Energy Studies (CEFES) at Elizade University, focused on the water–climate–agriculture nexus across West Africa’s Niger, Volta, and Senegal river basins.",
     "crumbs": [
-      "Research",
-      "Publications"
+      "Teaching"
     ]
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Email: olusegu3@msu.edu\nGitHub: @chrystali2002\nGoogle Scholar: Profile\nORCID: 0000-0001-7208-0095\n\nDepartment of Earth and Environmental Sciences, Michigan State University, East Lansing, MI 48824\nIf you’re reaching out about ASCENDE Network specifically, use ascende26@gmail.com instead.",
+    "objectID": "teaching.html#courses-i-am-prepared-to-teach-and-develop",
+    "href": "teaching.html#courses-i-am-prepared-to-teach-and-develop",
+    "title": "Teaching",
+    "section": "Courses I am prepared to teach and develop",
+    "text": "Courses I am prepared to teach and develop\n\nMeteorological instruments and observations. Sensor principles for temperature, humidity, pressure, wind, radiation, and precipitation; calibration against reference instruments; siting and exposure; data loggers; weekly labs that end in an uncertainty analysis. A term project would co-locate low-cost sensors with reference-grade instruments to quantify bias, drift, and response time.\nEnvironmental monitoring. Designing a monitoring plan and data-management plan for a real problem, such as wildfire-smoke exposure, irrigation demand, or greenhouse-gas exchange over cropland, using case studies from ground-based aerosol networks (AERONET), lidar profiling, eddy-covariance fluxes, and precipitation networks.\nClimate change and introductory atmospheric science, including large enrollments. Short in-class data activities in which students interpret a real record (a long-term CO2 series, a regional temperature trend, a drought index), building toward a “climate decision brief” on an adaptation option. Each topic begins with a phenomenon students can observe before turning to the physics that explains it.\nStatistical methods for climate data, including extreme value analysis and forecast verification.\nEnvironmental data analysis with Python, with GIS and remote sensing, as a computational lab adapted from my workshop materials.\nSensors and monitoring for sustainable agriculture. A field course on microclimate, soil-moisture, canopy-temperature, and evapotranspiration measurement for irrigation and heat-stress decisions.\nRegional climate modeling and climate-change applications.",
     "crumbs": [
-      "Contact"
+      "Teaching"
     ]
   },
   {
-    "objectID": "repositories.html",
-    "href": "repositories.html",
-    "title": "Repositories",
-    "section": "",
-    "text": "Pulled live from GitHub — stars, description, and language update automatically.\n\npinnedRepos = [\n  \"Olusegun-Python-Toolkit\",\n  \"ascende-network\",\n  \"nm-app\",\n  \"conus-drought-forecasting\" \n  // add more repo names here, exactly as they appear in the GitHub URL\n]\n\n\n\n\n\n\n\nrepos = Promise.all(\n  pinnedRepos.map(name =&gt;\n    fetch(`https://api.github.com/repos/chrystali2002/${name}`).then(r =&gt; r.json())\n  )\n)\n\n\n\n\n\n\n\nhtml`${repos.map(r =&gt; `\n  &lt;div class=\"card-block\"&gt;\n    &lt;h3&gt;&lt;a href=\"${r.html_url}\" target=\"_blank\"&gt;${r.name}&lt;/a&gt;&lt;/h3&gt;\n    &lt;p&gt;${r.description ?? \"No description provided.\"}&lt;/p&gt;\n    &lt;span class=\"pill\"&gt;${r.language ?? \"—\"}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;★ ${r.stargazers_count}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;Updated ${new Date(r.updated_at).toLocaleDateString()}&lt;/span&gt;\n    ${r.homepage ? `&lt;p&gt;&lt;a href=\"${r.homepage}\"&gt;Write-up →&lt;/a&gt;&lt;/p&gt;` : \"\"}\n  &lt;/div&gt;\n`).join(\"\")}`\n\n\n\n\n\n\nIf this list doesn’t load (e.g. viewing offline), see the static project highlights instead.",
+    "objectID": "teaching.html#educational-research-interests",
+    "href": "teaching.html#educational-research-interests",
+    "title": "Teaching",
+    "section": "Educational research interests",
+    "text": "Educational research interests\nI am interested in how observation-centered instruction influences student learning in atmospheric and environmental science:\n\nDoes measurement-first sequencing, in which students collect their own data before analyzing archived records, improve their reasoning about uncertainty and data quality?\nDoes a course-based undergraduate research experience built on a sustained campus monitoring dataset strengthen science identity and persistence, particularly among first-generation and transfer students (following the framework of Auchincloss et al., 2014)?\nWhich short data activities work best in large-enrollment climate courses?\n\nI would share results through geoscience-education venues and release datasets, notebooks, and laboratory protocols as open educational resources.",
     "crumbs": [
-      "Research",
-      "Repositories"
+      "Teaching"
     ]
   },
   {
-    "objectID": "grants.html",
-    "href": "grants.html",
-    "title": "Grants & Funding",
-    "section": "",
-    "text": "Grants and funded projects\n\n\n\n\n\n\n\n\n\nYears\nTitle\nFunder\nRole\nAmount\n\n\n\n\n2021–2024\nGreenhouse Gas Emissions and Mitigation in West Africa (CONCERT)\nGerman Federal Ministry of Education and Research (BMBF)\nCo-PI\n$90,000\n\n\n2013–2016\nAgri-Silviculture Impacts on Future Climate in West Africa\nGerman Federal Ministry of Education and Research (BMBF)\nPI\n$31,000\n\n\n2017–2018\nImpact of Climate Change on Tropospheric Microwave Communication in West Africa\nNational Space Research and Development Agency (NASRDA)\nPI\n$1,000\n\n\nSept–Dec 2022\nNational Evaluation of the Infrastructure and Climate Resilience Fund (ICRF)\nFederal Infrastructure and Climate Resilience Initiative\nCo-PI\n$1,000",
+    "objectID": "teaching.html#where-teaching-meets-research",
+    "href": "teaching.html#where-teaching-meets-research",
+    "title": "Teaching",
+    "section": "Where teaching meets research",
+    "text": "Where teaching meets research\nThe cases I teach from are the ones I work on: precipitation extremes and drought over West Africa, land–atmosphere coupling, and climate risk to crops. See the research overview, or the worked example of a full modeling pipeline from data and validation through uncertainty analysis.\nI want students to leave my courses able to look at the sky, a sensor record, or a climate projection and ask: How was this measured? How certain is it? What does it mean for the decisions we face?",
     "crumbs": [
-      "Research",
-      "Grants"
+      "Teaching"
     ]
   },
   {
-    "objectID": "grants.html#awards-fellowships",
-    "href": "grants.html#awards-fellowships",
-    "title": "Grants & Funding",
-    "section": "Awards & fellowships",
-    "text": "Awards & fellowships\n\nWASCAL Research Fellowship, West African Science Service Center on Climate Change, 2021–2024\nGerman Federal Ministry of Education and Research (BMBF) Doctoral Scholarship, 2013–2016\nNigeria–São Tomé/Príncipe Postgraduate Scholarship Award, 2009",
+    "objectID": "teaching.html#references",
+    "href": "teaching.html#references",
+    "title": "Teaching",
+    "section": "References",
+    "text": "References\nAuchincloss, L. C., Laursen, S. L., Branchaw, J. L., Eagan, K., Graham, M., Hanauer, D. I., Lawrie, G., McLinn, C. M., Pelaez, N., Rowland, S., Towns, M., Trautmann, N. M., Varma-Nelson, P., Weston, T. J., & Dolan, E. L. (2014). Assessment of course-based undergraduate research experiences: A meeting report. CBE—Life Sciences Education, 13(1), 29–40. https://doi.org/10.1187/cbe.14-01-0004\nFreeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. Proceedings of the National Academy of Sciences, 111(23), 8410–8415. https://doi.org/10.1073/pnas.1319030111",
     "crumbs": [
-      "Research",
-      "Grants"
-    ]
-  },
-  {
-    "objectID": "coursework.html",
-    "href": "coursework.html",
-    "title": "Coursework",
-    "section": "",
-    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "coursework.html#b.sc.-meteorology-20002006",
-    "href": "coursework.html#b.sc.-meteorology-20002006",
-    "title": "Coursework",
-    "section": "",
-    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "coursework.html#m.tech.-physics-space-physics-20102012",
-    "href": "coursework.html#m.tech.-physics-space-physics-20102012",
-    "title": "Coursework",
-    "section": "M.Tech., Physics (Space Physics) — 2010–2012",
-    "text": "M.Tech., Physics (Space Physics) — 2010–2012\n\nMathematical Methods\nQuantum Mechanics\nElectrodynamics\nComputational Physics\nDigital Electronics\nAdvanced Laboratory and Technology Techniques\nPlanetary Atmosphere\nIonospheric Physics\nGeomagnetic Phenomena\nSpace Weather\nMaster’s Thesis Research Project\n\nCourse lists reflect official transcripts (WES-evaluated). Grades and credit hours are omitted here for readability; available on request.",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "I am an atmospheric/climate scientist interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.\nTo address these questions, I integrate Earth system modeling, climate projections, geospatial analysis, remote sensing, statistical methods, and machine learning. My work spans scales from local landscapes to continental systems and draws on tools including RegCM4, WRF, WRF-Hydro, the Community Land Model, CMIP6, and CORDEX-CORE ensembles. Across my research, I seek to combine physical understanding with quantitative analysis to better understand climate extremes, land-atmosphere interactions, and environmental change.\nWhat motivates me most is the opportunity to transform complex climate data into knowledge that supports better decisions. Whether studying drought, heat extremes, hydrological change, land-cover dynamics, or agricultural systems, I am driven by questions that connect rigorous climate science with real-world environmental challenges and opportunities for adaptation and resilience.",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#research-profile",
-    "href": "about.html#research-profile",
-    "title": "About",
-    "section": "",
-    "text": "I am an atmospheric/climate scientist interested in how climate variability, extreme events, and land-surface processes interact to shape environmental systems and human vulnerability. My research examines the coupled relationships among the atmosphere, land surface, water cycle, and terrestrial ecosystems, and how these interactions influence risks to agriculture, water resources, and ecosystem resilience under a changing climate.\nTo address these questions, I integrate Earth system modeling, climate projections, geospatial analysis, remote sensing, statistical methods, and machine learning. My work spans scales from local landscapes to continental systems and draws on tools including RegCM4, WRF, WRF-Hydro, the Community Land Model, CMIP6, and CORDEX-CORE ensembles. Across my research, I seek to combine physical understanding with quantitative analysis to better understand climate extremes, land-atmosphere interactions, and environmental change.\nWhat motivates me most is the opportunity to transform complex climate data into knowledge that supports better decisions. Whether studying drought, heat extremes, hydrological change, land-cover dynamics, or agricultural systems, I am driven by questions that connect rigorous climate science with real-world environmental challenges and opportunities for adaptation and resilience.",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#research-interests",
-    "href": "about.html#research-interests",
-    "title": "About",
-    "section": "Research Interests",
-    "text": "Research Interests\nA simple question motivates my work: how do climate variability and extreme events influence the environmental systems on which society depends?\nI investigate this question through a combination of climate modeling, remote sensing, field observations, geospatial analysis, statistical methods, and machine learning. My goal is not only to understand the processes driving environmental change, but also to produce knowledge that can inform adaptation, risk reduction, and long-term sustainability.\nKey Areas of Interest: - Climate variability and extremes - Droughts, heatwaves, compound hazards, hydroclimatic variability, and climate risk - Land-atmosphere interactions - Vegetation-climate feedbacks, land-cover change, hydrological processes, and environmental system dynamics - Environmental change and resilience - Climate impacts on agriculture, water resources, ecosystems, and human-environment systems - Climate modeling & analysis — Developing and analyzing simulations using regional models (WRF, RegCM4) and large ensembles (CMIP6, CORDEX-CORE) for robust geospatial diagnostics - Geospatial and Earth system science - Climate modeling, remote sensing, GIScience, machine learning, and large-scale environmental data analysis - Climate data science — Leveraging Python, R, and MATLAB, alongside geospatial tools (ArcGIS, ArcPy), for processing and analyzing large-scale atmospheric datasets",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#research-vision",
-    "href": "about.html#research-vision",
-    "title": "About",
-    "section": "Research Vision",
-    "text": "Research Vision\nMy long-term goal is to build an interdisciplinary research program that advances understanding of how climate variability, compound extremes, and land-surface change interact across environmental systems. I am particularly interested in developing approaches that combine Earth system science, geospatial analytics, and emerging data-driven methods to improve climate-risk assessment and support adaptation in a rapidly changing world.   What excites me most is translating climate science into actionable knowledge. Whether for agricultural systems, water-resource management, ecosystem stewardship, or climate adaptation planning, I aim to produce research that not only advances scientific understanding but also supports informed decision-making. I am equally passionate about mentoring students, building collaborative research communities, and helping prepare the next generation of scientists to address complex environmental challenges.",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#current-position",
-    "href": "about.html#current-position",
-    "title": "About",
-    "section": "Current Position",
-    "text": "Current Position\nPostdoctoral Research Scholar Department of Earth & Environmental Sciences, Michigan State University January 2024 – Present\nLead research integrating climate and hydrological data for agricultural and environmental modeling across local, regional, and global scales using CMIP6 and CORDEX simulations. Apply machine learning, geospatial analysis, and climate data science to investigate climate hazards and environmental risk. Develop scalable computational frameworks for analyzing large climate and Earth-system datasets. Convening Chair, AGU 2026 Session: AI-Ensemble Modeling of Weather Extremes on Agricultural Production Systems. Co-convened AGU sessions on African hydrology and hydroclimatology in three consecutive years (AGU24, AGU25, and AGU26).",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#academic-path",
-    "href": "about.html#academic-path",
-    "title": "About",
-    "section": "Academic path",
-    "text": "Academic path\n\nWest African Science Service Center on Climate Change and Adapted Land Use (WASCAL) — Akure, Nigeria Research Fellow & Co-Principal Investigator · January 2021 – December 2024\nCo-led the BMBF-funded CONCERT project on greenhouse gas emissions and mitigation under climate and land-use change in West Africa, using a coupled WRF/WRF-Hydro Earth system model alongside eddy-covariance flux measurements. Taught postgraduate courses in statistical meteorology, hydrological modeling, and natural hazard assessment.\n\n\nUniversity of Warsaw, Institute of Geophysics — Warsaw, Poland Visiting Scientist / Technical Specialist · August 2021 – March 2022\nAir quality assessment using field measurements, lidar remote sensing (ADR-PollyXT), and data-driven analytical approaches.\n\n\nKarlsruhe Institute of Technology (KIT — IMK-IFU) — Garmisch-Partenkirchen, Germany Postdoctoral Research Scholar · September 2016 – September 2017\nProduced high-resolution WRF (12 km) and CLM climate simulations for the WASCAL project. Key contributor to the WASCAL ensemble dataset published in Earth System Science Data.\n\n(Full appointment history — including NASRDA, University of Cape Town, and early teaching roles at FUTA and Elizade University — is available in my CV or on ORCID.)",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#education",
-    "href": "about.html#education",
-    "title": "About",
-    "section": "Education",
-    "text": "Education\n\nPh.D., Meteorology and Climate Science — Federal University of Technology, Akure (FUTA), Nigeria (2013–2016). Thesis: Investigating Land Cover Types for Mitigating Climate Change Impacts in West Africa. Funded by a BMBF Doctoral Scholarship.\nM.Tech., Physics (Space Physics) — FUTA, Nigeria (2010–2012)\nB.Sc., Meteorology — FUTA, Nigeria (2000–2006)\n\n(Degree titles follow the U.S. credential evaluation. See the full coursework for both degrees.)",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#current-focus-beyond-research",
-    "href": "about.html#current-focus-beyond-research",
-    "title": "About",
-    "section": "Current focus beyond research",
-    "text": "Current focus beyond research\n\nFounder & Director, ASCENDE Network — a global, women-centered mentorship community connecting early-career climate scientists across Africa, Europe, and North America\nAssociate Editor, Air Quality, Atmosphere and Health (Springer Nature), 2025–present\nPeer reviewer for International Journal of Climatology, Environmental Research Letters, GeoHealth, and several other journals",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "about.html#elsewhere",
-    "href": "about.html#elsewhere",
-    "title": "About",
-    "section": "Elsewhere",
-    "text": "Elsewhere\n\nGoogle Scholar\nORCID: 0000-0001-7208-0095\nGitHub",
-    "crumbs": [
-      "About"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Christiana F. Olusegun",
-    "section": "",
-    "text": "I am a Postdoctoral Research Scholar in the Department of Earth and Environmental Sciences at Michigan State University. I study how the atmosphere, land surface, and terrestrial biosphere interact as a coupled system — and how that coupling shapes risk to agriculture, water resources, and ecosystems as the climate changes. I work across regional-to-continental Earth system models (RegCM4, WRF, WRF-Hydro, CLM), CMIP6/CORDEX-CORE ensembles, and machine learning, with a geographic focus spanning West Africa and the continental United States.\nI also teach. My courses and workshops follow one idea: students should be able to look at a sensor record or a climate projection and ask how it was measured, how certain it is, and what it means for a decision.\nMore about me →",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#what-im-working-on",
-    "href": "index.html#what-im-working-on",
-    "title": "Christiana F. Olusegun",
-    "section": "What I’m working on",
-    "text": "What I’m working on\n\nVegetation–climate coupling & compound extremes\nExploring how vegetation, climate variability, and extreme events interact across the Earth system, and how those interactions influence environmental change, climate risk, and adaptation.\nCMIP6CORDEX-COREMachine Learning\n\n\nOlusegun Python Toolkit\nAn offline, plug-and-play Python/Jupyter/ML environment (pandas, NumPy, PyTorch, TensorFlow, and more) built so members of the ASCENDE Network with limited internet access can complete climate-relevant coding exercises.\nPythonOpen SourceOffline-first\nView on GitHub →\n\n\nASCENDE Network\nA global, women-centered mentorship community connecting early-career climate scientists across Africa, Europe, and North America through monthly virtual hangouts.\nCommunityMentorship\nVisit the site →",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#latest-from-the-blog",
-    "href": "index.html#latest-from-the-blog",
-    "title": "Christiana F. Olusegun",
-    "section": "Latest from the blog",
-    "text": "Latest from the blog\n\nWelcome to the blog\nDoes correcting irrigation in satellite soil moisture improve drought forecasts?\nClimate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "travel.html",
-    "href": "travel.html",
-    "title": "Travel",
-    "section": "",
-    "text": "Nigeria: Abuja · Zaria · Kaduna · Lagos · Abeokuta (Ogun State) · Ibadan (Oyo State) · Osogbo (Osun State) · Enugu · Abakaliki (Ebonyi State)\nBurkina Faso\nAccra, Ghana\nCameroon\n\n\n\n\nMinas Gerais · Rio de Janeiro · Brasília · São Paulo\n\n\n\nBerlin & Munich, Germany · Switzerland · Poland (Warsaw) · Turkey (Antalya) · France · Trieste, Italy\n\n\n\nChennai, India\n\n\n\nWashington, D.C. · Atlanta, GA · Michigan · Chicago, IL · New Jersey · Virginia\n\nI will add a short story, dates, and photos to each of these once I’m able to retrieve them — turning this section into a proper travelogue rather than just a list of pins. In the meantime, what I can say is this: every one of these places has taught me something. Working and traveling across such different corners of the world — from research stations in West Africa to conference halls in Europe, from field sites in Brazil to a new life in the United States — has meant constantly encountering people whose experiences, assumptions, and ways of solving problems look nothing like my own. That exposure has shaped how I think as a scientist just as much as any dataset or model has: it’s taught me to ask better questions, hold my conclusions a little more loosely, and stay curious about perspectives I haven’t considered yet.",
-    "crumbs": [
-      "Beyond Work",
-      "Travel"
-    ]
-  },
-  {
-    "objectID": "travel.html#where-ive-been",
-    "href": "travel.html#where-ive-been",
-    "title": "Travel",
-    "section": "",
-    "text": "Nigeria: Abuja · Zaria · Kaduna · Lagos · Abeokuta (Ogun State) · Ibadan (Oyo State) · Osogbo (Osun State) · Enugu · Abakaliki (Ebonyi State)\nBurkina Faso\nAccra, Ghana\nCameroon\n\n\n\n\nMinas Gerais · Rio de Janeiro · Brasília · São Paulo\n\n\n\nBerlin & Munich, Germany · Switzerland · Poland (Warsaw) · Turkey (Antalya) · France · Trieste, Italy\n\n\n\nChennai, India\n\n\n\nWashington, D.C. · Atlanta, GA · Michigan · Chicago, IL · New Jersey · Virginia\n\nI will add a short story, dates, and photos to each of these once I’m able to retrieve them — turning this section into a proper travelogue rather than just a list of pins. In the meantime, what I can say is this: every one of these places has taught me something. Working and traveling across such different corners of the world — from research stations in West Africa to conference halls in Europe, from field sites in Brazil to a new life in the United States — has meant constantly encountering people whose experiences, assumptions, and ways of solving problems look nothing like my own. That exposure has shaped how I think as a scientist just as much as any dataset or model has: it’s taught me to ask better questions, hold my conclusions a little more loosely, and stay curious about perspectives I haven’t considered yet.",
-    "crumbs": [
-      "Beyond Work",
-      "Travel"
-    ]
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog",
-    "section": "",
-    "text": "1 min\n\n\n\n\n\n\nDoes correcting irrigation in satellite soil moisture improve drought forecasts?\n\n\n\nA controlled test over US croplands, and what a null result taught me about scale.\n\n\n\n\n\n\nSep 6, 2026\n\n8 min\n\n\n\n\n\n\nWelcome to the blog\n\n\n\nWelcome to my personal website. This blog highlights research questions, experiments, and ideas that I investigate out of curiosity. Some may never become published studies, but they are still meaningful explorations that deserve to be documented. Research is something I genuinely enjoy, both professionally and as a hobby.\n\n\n\n\n\n\nSep 5, 2026\n\n1 min\n\n\n\n\n\n\nClimate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa\n\n\n\nUnpublished analysis: modeling how climate-correlated cocoa and coffee allocation may shift across West Africa through 2070.\n\n\n\n\n\n\nSep 1, 2026\n\n9 min\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Blog"
+      "Teaching"
     ]
   }
 ]
