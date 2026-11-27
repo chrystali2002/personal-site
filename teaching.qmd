@@ -1,0 +1,208 @@
+---
+title: "Teaching"
+subtitle: "Teaching observation, uncertainty, and data analysis for environmental decisions"
+toc: true
+---
+
+Environmental science is fundamentally an observational science. Whether
+measuring atmospheric conditions in the field, analyzing climate datasets,
+interpreting remote sensing products, or evaluating model simulations,
+students must learn how observations become evidence and how evidence
+informs decisions.
+
+My own path has followed that same sequence. I began by teaching physics
+laboratories and meteorological instrumentation, went on to teach statistical
+analysis of climate data to graduate students, and now apply observations and
+Earth-system models to questions of water, food, and climate risk. That
+trajectory gives my teaching a consistent structure, the
+observation-to-decision cycle.
+
+```{=html}
+<div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:stretch;margin:1.5rem 0 0.5rem;">
+  <div class="card-block" style="flex:1 1 130px;margin:0;padding:0.7rem 0.9rem;"><strong>Observe</strong><br><small>weather, sky, landscape</small></div>
+  <div class="card-block" style="flex:1 1 130px;margin:0;padding:0.7rem 0.9rem;"><strong>Measure</strong><br><small>sensors, calibration, uncertainty</small></div>
+  <div class="card-block" style="flex:1 1 130px;margin:0;padding:0.7rem 0.9rem;"><strong>Analyze</strong><br><small>QC, statistics, code, GIS</small></div>
+  <div class="card-block" style="flex:1 1 130px;margin:0;padding:0.7rem 0.9rem;"><strong>Model</strong><br><small>physical and data-driven</small></div>
+  <div class="card-block" style="flex:1 1 130px;margin:0;padding:0.7rem 0.9rem;"><strong>Decide</strong><br><small>agriculture, water, air, adaptation</small></div>
+</div>
+<p style="font-size:0.85rem;opacity:0.8;"><em>The observation-to-decision cycle that structures my courses, assignments, and assessments. New questions drive new observations.</em></p>
+```
+
+## Teaching philosophy
+
+I teach instruments as tools for thinking, not just as research equipment.
+Students learn how a sensor works, how it is calibrated and sited, how
+uncertain its readings are, and when its record should not be trusted. They
+then analyze real data with scaffolding matched to their preparation, test
+models against what they measured, and use the result to support or evaluate
+a real decision.
+
+I design courses backward from explicit learning outcomes and use frequent
+low-stakes assessment. I also replace portions of lecture with active
+learning, which a meta-analysis of 225 STEM studies found raises examination
+performance and lowers failure rates (Freeman et al., 2014). Because many of
+my students have had uneven access to equipment, software, and bandwidth, I
+build courses so that this access does not decide who succeeds. Teaching
+students from multiple countries, disciplinary backgrounds, and levels of
+quantitative preparation has reinforced for me the importance of providing
+multiple pathways to success while maintaining high academic expectations.
+
+**Assessing learning.** I combine laboratory notebooks, data-analysis
+reports, short concept checks, project presentations, reflective writing, and
+cumulative investigations. Together, these let students show both conceptual
+understanding and the ability to apply scientific methods to authentic
+environmental problems.
+
+## Teaching experience
+
+| Institution | Role | Years | Courses and activities |
+|---|---|---|---|
+| Michigan State University | Invited guest lecturer | Fall 2026 | GLG 446, Sustainable Food Systems (400-level): climate variability, water availability, and crop production |
+| WASCAL graduate program, Akure, Nigeria | Primary instructor for WSC 907 | 2022 | WSC 907, Statistical Methods in Meteorology and Climatology (graduate); students from multiple West African countries |
+| University of Cape Town | Invited guest lecturer | 2014 | Regional climate modeling and climate-change applications, final-year undergraduates |
+| Elizade University, Dept. of Physics | Assistant lecturer | 2012–2013 | PHY 101 and PHY 102, General Physics I and II, with laboratories |
+| Federal University of Technology, Akure (FUTA), Dept. of Meteorology | Teaching assistant and laboratory instructor | 2008–2012 | Atmospheric Physics Experiment I; Instrumentation and Environmental Measurement; MCS 402 Climate Change and Variability; MCS 403 Numerical Weather Prediction; MCS 405 Remote Sensing and GIS Applications |
+
+: Instructional roles {.striped}
+
+## Teaching in practice
+
+### From instruments to evidence
+
+In laboratory courses I independently ran sessions, demonstrated meteorological
+and environmental monitoring instruments, and assisted with field
+observations. In one laboratory, student groups measured air temperature with
+instruments deployed at different locations around the department building.
+They expected identical values but observed noticeable differences among the
+sensors. That surprise became the lesson: we discussed sensor siting, radiative
+exposure, ventilation, and measurement uncertainty. Students then compared
+their observations, identified likely sources of bias, and reflected on how
+instrument placement shapes an environmental dataset. They carried their
+observations through quality control, analysis, and a written scientific
+report, the full chain from instrument to evidence.
+
+### Measurement and uncertainty in introductory physics
+
+In a laboratory measuring gravitational acceleration with a simple pendulum,
+several groups obtained different estimates of *g* and at first assumed their
+calculations were wrong. We examined the possible sources of variability
+together, including timing precision, length measurement, and experimental
+setup. Students then repeated their trials, quantified their uncertainty, and
+compared results statistically. Their reports shifted from focusing only on the
+final value toward discussing the reliability of their measurements. Teaching
+first-year students to treat every measurement as a value *with* an
+uncertainty laid the foundation for how I now teach atmospheric observation.
+
+### Adapting graduate instruction to diverse learners
+
+As primary instructor for the graduate course Statistical Methods in
+Meteorology and Climatology (WSC 907), serving students from multiple West African
+countries, I developed the lectures, assignments, and applied exercises around
+real atmospheric and climate datasets, tying each statistical method to a
+physical question. Early on, I noticed that students could apply statistical
+equations correctly but struggled to interpret the results in environmental
+terms. In response, I redesigned the exercises around rainfall and temperature
+datasets from the students' home countries. Instead of only calculating
+correlations and significance levels, students had to explain what their
+results meant for the climate system they knew. Their reports showed stronger
+interpretation and greater engagement, because the data described climates
+they had lived in.
+
+### Python, GIS, and environmental data analysis
+
+Modern monitoring produces far more data than students can inspect by hand, so
+I teach computation as part of observation. I have designed and delivered at
+least five workshops in Python programming, environmental data analysis,
+geospatial methods, and climate-science applications for students,
+researchers, and practitioners, with groups of 5 to 30 participants. Many
+participants had limited or unreliable internet access, so I built and
+released an open-source toolkit: an offline, plug-and-play Python/Jupyter
+environment that lets learners complete climate-data exercises without a
+stable connection ([Olusegun Python Toolkit](https://github.com/chrystali2002/Olusegun-Python-Toolkit)).
+In one workshop, participants quality-controlled station rainfall
+observations, mapped spatial patterns with GIS tools, and interpreted the
+implications for drought monitoring and water-resource management.
+
+## Mentoring
+
+I have informally mentored three M.S. and two Ph.D. students in data analysis,
+geospatial methods, and scientific programming, and have supported graduate
+students and junior researchers at WASCAL, KIT, and MSU in climate modeling,
+statistical methods, and scientific writing. I also founded the
+[ASCENDE Network](https://chrystali2002.github.io/ascende-network), a global
+mentorship community for early-career women climate scientists with monthly
+virtual sessions. Since 2026 I am also an Affiliate Fellow of the Centre for
+Environment, Food Systems & Energy Studies (CEFES) at Elizade University,
+focused on the water–climate–agriculture nexus across West Africa's Niger,
+Volta, and Senegal river basins.
+
+## Courses I am prepared to teach and develop
+
+- **Meteorological instruments and observations.** Sensor principles for
+  temperature, humidity, pressure, wind, radiation, and precipitation;
+  calibration against reference instruments; siting and exposure; data loggers;
+  weekly labs that end in an uncertainty analysis. A term project would
+  co-locate low-cost sensors with reference-grade instruments to quantify bias,
+  drift, and response time.
+- **Environmental monitoring.** Designing a monitoring plan and data-management
+  plan for a real problem, such as wildfire-smoke exposure, irrigation demand,
+  or greenhouse-gas exchange over cropland, using case studies from ground-based
+  aerosol networks (AERONET), lidar profiling, eddy-covariance fluxes, and
+  precipitation networks.
+- **Climate change and introductory atmospheric science, including large
+  enrollments.** Short in-class data activities in which students interpret a
+  real record (a long-term CO~2~ series, a regional temperature trend, a drought
+  index), building toward a "climate decision brief" on an adaptation option.
+  Each topic begins with a phenomenon students can observe before turning to
+  the physics that explains it.
+- **Statistical methods for climate data**, including extreme value analysis
+  and forecast verification.
+- **Environmental data analysis with Python**, with GIS and remote sensing, as a
+  computational lab adapted from my workshop materials.
+- **Sensors and monitoring for sustainable agriculture.** A field course on
+  microclimate, soil-moisture, canopy-temperature, and evapotranspiration
+  measurement for irrigation and heat-stress decisions.
+- **Regional climate modeling** and climate-change applications.
+
+## Educational research interests
+
+I am interested in how observation-centered instruction influences student
+learning in atmospheric and environmental science:
+
+1. Does measurement-first sequencing, in which students collect their own data
+   before analyzing archived records, improve their reasoning about uncertainty
+   and data quality?
+2. Does a course-based undergraduate research experience built on a sustained
+   campus monitoring dataset strengthen science identity and persistence,
+   particularly among first-generation and transfer students (following the
+   framework of Auchincloss et al., 2014)?
+3. Which short data activities work best in large-enrollment climate courses?
+
+I would share results through geoscience-education venues and release
+datasets, notebooks, and laboratory protocols as open educational resources.
+
+## Where teaching meets research
+
+The cases I teach from are the ones I work on: precipitation extremes and
+drought over West Africa, land–atmosphere coupling, and climate risk to crops.
+See the [research overview](research.qmd), or the
+[worked example of a full modeling pipeline](blog/posts/cocoa-coffee-west-africa/index.qmd)
+from data and validation through uncertainty analysis.
+
+I want students to leave my courses able to look at the sky, a sensor record,
+or a climate projection and ask: *How was this measured? How certain is it?
+What does it mean for the decisions we face?*
+
+## References
+
+Auchincloss, L. C., Laursen, S. L., Branchaw, J. L., Eagan, K., Graham, M.,
+Hanauer, D. I., Lawrie, G., McLinn, C. M., Pelaez, N., Rowland, S., Towns, M.,
+Trautmann, N. M., Varma-Nelson, P., Weston, T. J., & Dolan, E. L. (2014).
+Assessment of course-based undergraduate research experiences: A meeting
+report. *CBE—Life Sciences Education*, 13(1), 29–40.
+<https://doi.org/10.1187/cbe.14-01-0004>
+
+Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H.,
+& Wenderoth, M. P. (2014). Active learning increases student performance in
+science, engineering, and mathematics. *Proceedings of the National Academy of
+Sciences*, 111(23), 8410–8415. <https://doi.org/10.1073/pnas.1319030111>
