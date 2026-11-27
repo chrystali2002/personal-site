@@ -1,0 +1,89 @@
+---
+title: "Research"
+subtitle: "Land–atmosphere–biosphere coupling, climate extremes, and agricultural risk"
+toc: true
+---
+
+I study how the atmosphere, land surface, and terrestrial biosphere interact as
+a coupled system, and how that coupling shapes risk to agriculture, water
+resources, and ecosystems under a changing climate. My work combines
+physics-based Earth system models (RegCM4, WRF, WRF-Hydro, and the Community
+Land Model), CMIP6 and CORDEX-CORE ensembles, statistical extremes analysis, and
+machine learning, with a geographic focus on West Africa and the continental
+United States.
+
+## Research themes
+
+::: {.card-block}
+### Forecasting drought, heat, and compound extremes
+AI- and physics-based approaches to predicting and characterizing climate
+hazards for agriculture.
+
+- An irrigation-aware ConvLSTM framework for sub-seasonal vegetation drought
+  forecasting over semi-arid U.S. cropland, using MODIS, SMAP root-zone soil
+  moisture, irrigation fraction, and teleconnection indices (in preparation;
+  part submitted to AGU)
+- Compound heat–drought stress during maize silking across the continental
+  U.S. (submitted)
+
+<span class="pill">ConvLSTM</span><span class="pill">Remote sensing</span><span class="pill">Compound extremes</span>
+:::
+
+::: {.card-block}
+### Regional climate modeling and land–atmosphere interactions
+How land cover and land use shape regional climate over West Africa.
+
+- High-resolution WRF and CLM simulations for the WASCAL regional ensemble
+  ([Heinzeller et al., 2018](https://doi.org/10.5194/essd-10-815-2018))
+- Impacts of tree, C3, and C4 plant functional types on West African future
+  climate ([Olusegun et al., 2018](https://doi.org/10.3390/cli6020035))
+- Coupled WRF/WRF-Hydro modeling and eddy-covariance measurements of land-use
+  change, precipitation extremes, and greenhouse gases (CONCERT project)
+
+<span class="pill">RegCM4</span><span class="pill">WRF / WRF-Hydro</span><span class="pill">CLM</span>
+:::
+
+::: {.card-block}
+### Hydroclimate and extremes across Africa
+Evaluating how regional climate models and ensembles represent droughts, dry
+and wet spells, and monsoon behavior.
+
+- Drought duration and severity over Africa with copula modeling of
+  CORDEX-CORE simulations
+  ([Olusegun et al., 2023](https://doi.org/10.1002/joc.8049))
+- Dry and wet spell events over West Africa
+  ([Olusegun et al., 2022](https://doi.org/10.1007/s40808-022-01423-5))
+- Warming-level impacts on consecutive dry and wet days
+  ([Klutse et al., 2018](https://doi.org/10.1088/1748-9326/aab37b))
+
+<span class="pill">CORDEX-CORE</span><span class="pill">Extreme value analysis</span><span class="pill">Copulas</span>
+:::
+
+::: {.card-block}
+### Climate impacts on food systems
+Connecting climate projections to crops and food security, from country to
+global scales.
+
+- Unpublished analysis of climate-driven change in cocoa and arabica coffee
+  allocation across West Africa:
+  [read the full write-up](blog/posts/cocoa-coffee-west-africa/index.qmd)
+
+<span class="pill">Agriculture</span><span class="pill">CMIP6</span><span class="pill">Random Forest</span>
+:::
+
+## Funding, outputs, and service
+
+- [Publications](publications.qmd): peer-reviewed articles, book chapters, and
+  conference contributions
+- [Grants and funding](grants.qmd)
+- [Projects](projects.qmd) and [repositories](repositories.qmd): open-source
+  tools, including the Olusegun Python Toolkit
+- Associate Editor, *Air Quality, Atmosphere and Health* (Springer Nature);
+  convener of AGU sessions on African hydrology and on AI-ensemble modeling of
+  weather extremes for agriculture
+
+## Research and teaching
+
+My research questions become the case studies and datasets in my
+[courses](teaching.qmd), and my teaching shapes how I communicate model results
+and their uncertainty to non-specialists.
