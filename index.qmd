@@ -1,6 +1,6 @@
 ---
 title: "Christiana F. Olusegun"
-subtitle: "Earth system scientist — land, atmosphere & biosphere under a changing climate"
+subtitle: "Earth system scientist and educator — modeling climate risk, and teaching the observation and data skills to work on it"
 page-layout: full
 toc: false
 ---
@@ -22,7 +22,33 @@ Earth system models (RegCM4, WRF, WRF-Hydro, CLM), CMIP6/CORDEX-CORE
 ensembles, and machine learning, with a geographic focus spanning West Africa
 and the continental United States.
 
-[Read more about my research →](about.qmd)
+I also teach. My courses and workshops follow one idea: students should be
+able to look at a sensor record or a climate projection and ask how it was
+measured, how certain it is, and what it means for a decision.
+
+[More about me →](about.qmd)
+:::
+:::
+:::
+
+::: {.columns}
+::: {.column width="50%"}
+::: {.card-block}
+### Research
+Investigating and analyzing drought and compound extremes, regional climate modeling over West
+Africa, and climate impacts on crops and food systems.
+
+[Explore my research →](research.qmd)
+:::
+:::
+::: {.column width="50%"}
+::: {.card-block}
+### Teaching
+Meteorological observation, uncertainty, statistics for climate data, and
+Python and GIS for environmental data, from first-year labs to graduate
+courses.
+
+[Explore my teaching →](teaching.qmd)
 :::
 :::
 :::
@@ -73,4 +99,4 @@ hangouts.
 
 - [Welcome to the blog](blog/posts/welcome/index.qmd) 
 - [Does correcting irrigation in satellite soil moisture improve drought forecasts?](blog/posts/irrigation-drought-forecasting/Index.qmd)
-- [Climate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa](blog/posts/cocoa-coffee-west-Africa/index.qmd)
+- [Climate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa](blog/posts/cocoa-coffee-west-africa/index.qmd)
