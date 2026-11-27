@@ -73,6 +73,119 @@
     ]
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "I study how the atmosphere, land surface, and terrestrial biosphere interact as a coupled system, and how that coupling shapes risk to agriculture, water resources, and ecosystems under a changing climate. My work combines physics-based Earth system models (RegCM4, WRF, WRF-Hydro, and the Community Land Model), CMIP6 and CORDEX-CORE ensembles, statistical extremes analysis, and machine learning, with a geographic focus on West Africa and the continental United States.",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#research-themes",
+    "href": "research.html#research-themes",
+    "title": "Research",
+    "section": "Research themes",
+    "text": "Research themes\n\nForecasting drought, heat, and compound extremes\nAI- and physics-based approaches to predicting and characterizing climate hazards for agriculture.\n\nAn irrigation-aware ConvLSTM framework for sub-seasonal vegetation drought forecasting over semi-arid U.S. cropland, using MODIS, SMAP root-zone soil moisture, irrigation fraction, and teleconnection indices (in preparation; part submitted to AGU)\nCompound heat–drought stress during maize silking across the continental U.S. (submitted)\n\nConvLSTMRemote sensingCompound extremes\n\n\nRegional climate modeling and land–atmosphere interactions\nHow land cover and land use shape regional climate over West Africa.\n\nHigh-resolution WRF and CLM simulations for the WASCAL regional ensemble (Heinzeller et al., 2018)\nImpacts of tree, C3, and C4 plant functional types on West African future climate (Olusegun et al., 2018)\nCoupled WRF/WRF-Hydro modeling and eddy-covariance measurements of land-use change, precipitation extremes, and greenhouse gases (CONCERT project)\n\nRegCM4WRF / WRF-HydroCLM\n\n\nHydroclimate and extremes across Africa\nEvaluating how regional climate models and ensembles represent droughts, dry and wet spells, and monsoon behavior.\n\nDrought duration and severity over Africa with copula modeling of CORDEX-CORE simulations (Olusegun et al., 2023)\nDry and wet spell events over West Africa (Olusegun et al., 2022)\nWarming-level impacts on consecutive dry and wet days (Klutse et al., 2018)\n\nCORDEX-COREExtreme value analysisCopulas\n\n\nClimate impacts on food systems\nConnecting climate projections to crops and food security, from country to global scales.\n\nUnpublished analysis of climate-driven change in cocoa and arabica coffee allocation across West Africa: read the full write-up\n\nAgricultureCMIP6Random Forest",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#funding-outputs-and-service",
+    "href": "research.html#funding-outputs-and-service",
+    "title": "Research",
+    "section": "Funding, outputs, and service",
+    "text": "Funding, outputs, and service\n\nPublications: peer-reviewed articles, book chapters, and conference contributions\nGrants and funding\nProjects and repositories: open-source tools, including the Olusegun Python Toolkit\nAssociate Editor, Air Quality, Atmosphere and Health (Springer Nature); convener of AGU sessions on African hydrology and on AI-ensemble modeling of weather extremes for agriculture",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "research.html#research-and-teaching",
+    "href": "research.html#research-and-teaching",
+    "title": "Research",
+    "section": "Research and teaching",
+    "text": "Research and teaching\nMy research questions become the case studies and datasets in my courses, and my teaching shapes how I communicate model results and their uncertainty to non-specialists.",
+    "crumbs": [
+      "Research"
+    ]
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Email: olusegu3@msu.edu\nGitHub: @chrystali2002\nGoogle Scholar: Profile\nORCID: 0000-0001-7208-0095\n\nDepartment of Earth and Environmental Sciences, Michigan State University, East Lansing, MI 48824\nIf you’re reaching out about ASCENDE Network specifically, use ascende26@gmail.com instead.",
+    "crumbs": [
+      "Contact"
+    ]
+  },
+  {
+    "objectID": "repositories.html",
+    "href": "repositories.html",
+    "title": "Repositories",
+    "section": "",
+    "text": "Pulled live from GitHub — stars, description, and language update automatically.\n\npinnedRepos = [\n  \"Olusegun-Python-Toolkit\",\n  \"ascende-network\",\n  \"nm-app\",\n  \"conus-drought-forecasting\" \n  // add more repo names here, exactly as they appear in the GitHub URL\n]\n\n\n\n\n\n\n\nrepos = Promise.all(\n  pinnedRepos.map(name =&gt;\n    fetch(`https://api.github.com/repos/chrystali2002/${name}`).then(r =&gt; r.json())\n  )\n)\n\n\n\n\n\n\n\nhtml`${repos.map(r =&gt; `\n  &lt;div class=\"card-block\"&gt;\n    &lt;h3&gt;&lt;a href=\"${r.html_url}\" target=\"_blank\"&gt;${r.name}&lt;/a&gt;&lt;/h3&gt;\n    &lt;p&gt;${r.description ?? \"No description provided.\"}&lt;/p&gt;\n    &lt;span class=\"pill\"&gt;${r.language ?? \"—\"}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;★ ${r.stargazers_count}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;Updated ${new Date(r.updated_at).toLocaleDateString()}&lt;/span&gt;\n    ${r.homepage ? `&lt;p&gt;&lt;a href=\"${r.homepage}\"&gt;Write-up →&lt;/a&gt;&lt;/p&gt;` : \"\"}\n  &lt;/div&gt;\n`).join(\"\")}`\n\n\n\n\n\n\nIf this list doesn’t load (e.g. viewing offline), see the static project highlights instead.",
+    "crumbs": [
+      "Research",
+      "Repositories"
+    ]
+  },
+  {
+    "objectID": "grants.html",
+    "href": "grants.html",
+    "title": "Grants & Funding",
+    "section": "",
+    "text": "Grants and funded projects\n\n\n\n\n\n\n\n\n\nYears\nTitle\nFunder\nRole\nAmount\n\n\n\n\n2021–2024\nGreenhouse Gas Emissions and Mitigation in West Africa (CONCERT)\nGerman Federal Ministry of Education and Research (BMBF)\nCo-PI\n$90,000\n\n\n2013–2016\nAgri-Silviculture Impacts on Future Climate in West Africa\nGerman Federal Ministry of Education and Research (BMBF)\nPI\n$31,000\n\n\n2017–2018\nImpact of Climate Change on Tropospheric Microwave Communication in West Africa\nNational Space Research and Development Agency (NASRDA)\nPI\n$1,000\n\n\nSept–Dec 2022\nNational Evaluation of the Infrastructure and Climate Resilience Fund (ICRF)\nFederal Infrastructure and Climate Resilience Initiative\nCo-PI\n$1,000",
+    "crumbs": [
+      "Research",
+      "Grants"
+    ]
+  },
+  {
+    "objectID": "grants.html#awards-fellowships",
+    "href": "grants.html#awards-fellowships",
+    "title": "Grants & Funding",
+    "section": "Awards & fellowships",
+    "text": "Awards & fellowships\n\nWASCAL Research Fellowship, West African Science Service Center on Climate Change, 2021–2024\nGerman Federal Ministry of Education and Research (BMBF) Doctoral Scholarship, 2013–2016\nNigeria–São Tomé/Príncipe Postgraduate Scholarship Award, 2009",
+    "crumbs": [
+      "Research",
+      "Grants"
+    ]
+  },
+  {
+    "objectID": "coursework.html",
+    "href": "coursework.html",
+    "title": "Coursework",
+    "section": "",
+    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
+    "objectID": "coursework.html#b.sc.-meteorology-20002006",
+    "href": "coursework.html#b.sc.-meteorology-20002006",
+    "title": "Coursework",
+    "section": "",
+    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
+    "objectID": "coursework.html#m.tech.-physics-space-physics-20102012",
+    "href": "coursework.html#m.tech.-physics-space-physics-20102012",
+    "title": "Coursework",
+    "section": "M.Tech., Physics (Space Physics) — 2010–2012",
+    "text": "M.Tech., Physics (Space Physics) — 2010–2012\n\nMathematical Methods\nQuantum Mechanics\nElectrodynamics\nComputational Physics\nDigital Electronics\nAdvanced Laboratory and Technology Techniques\nPlanetary Atmosphere\nIonospheric Physics\nGeomagnetic Phenomena\nSpace Weather\nMaster’s Thesis Research Project\n\nCourse lists reflect official transcripts (WES-evaluated). Grades and credit hours are omitted here for readability; available on request.",
+    "crumbs": [
+      "Coursework"
+    ]
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -160,79 +273,6 @@
     "text": "Elsewhere\n\nGoogle Scholar\nORCID: 0000-0001-7208-0095\nGitHub",
     "crumbs": [
       "About"
-    ]
-  },
-  {
-    "objectID": "coursework.html",
-    "href": "coursework.html",
-    "title": "Coursework",
-    "section": "",
-    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "coursework.html#b.sc.-meteorology-20002006",
-    "href": "coursework.html#b.sc.-meteorology-20002006",
-    "title": "Coursework",
-    "section": "",
-    "text": "General Chemistry I\nUse of English I\nEngineering Drawing\nIntroductory Mathematics I (Algebra and Trigonometry)\nGeneral Physics I\nGeneral Physics III\nGeneral Physics (Laboratory) I\nGeneral Chemistry II\nUse of English II\nInformation Retrieval\nLogic and Philosophy\nWorkshop Practice\nElementary Mathematics II\nElementary Mathematics III\nGeneral Physics II\nGeneral Physics (Laboratory) II\n\n\n\n\n\nGeneral Agriculture (Theory)\nMan and His Environment\nComputer Programming I\nCodes, Observations and Plotting\nMathematical Methods\nElementary Differential Equations I\nThermal Physics\nGeneral Agriculture (Practical)\nInstrumentation and Environmental Measurement\nIntroduction to Numerical Analysis\nLinear Algebra II\nElectric Circuits and Electronics\nWaves and Optics\nBasic Electronics\n\n\n\n\n\nWorld Climatology\nAtmospheric Physics Experiment I\nAtmospheric Thermodynamics\nFluid Dynamics\nVector and Tensor Analysis\nElementary Differential Equation II\nAnalytical Mechanics I\nExperimental Physics I\nElectronic Engineering I\nPrinciples of Economics\nDynamic Meteorology\nSynoptic Analysis and Current Weather I\nAtmospheric Physics Experiment II\nCloud Physics\nField Trip\nStatistics for Physical Sciences and Engineering Students\n\n\n\n\n\nAtmospheric Radiation\nAgricultural Meteorology\nTropical Meteorology\nBoundary Layer and Turbulence\nSatellite Meteorology\nAeronautical Weather Forecasting\nSynoptic Analysis and Current Weather II\nHydrometeorology\nIndustrial Training (SIWES)\n\n\n\n\n\nSoil and Water Conservation\nCrop/Soil Water Management\nWest African Meteorology\nMarine and Physical Oceanography\nComputer Application in Meteorology\nCase Study of Meteorology Phenomena: Seminar\nMeso-Scale Weather Systems\nDynamical Oceanography\nAdvanced Dynamical Meteorology and Numerical Weather Prediction\nThesis Project",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "coursework.html#m.tech.-physics-space-physics-20102012",
-    "href": "coursework.html#m.tech.-physics-space-physics-20102012",
-    "title": "Coursework",
-    "section": "M.Tech., Physics (Space Physics) — 2010–2012",
-    "text": "M.Tech., Physics (Space Physics) — 2010–2012\n\nMathematical Methods\nQuantum Mechanics\nElectrodynamics\nComputational Physics\nDigital Electronics\nAdvanced Laboratory and Technology Techniques\nPlanetary Atmosphere\nIonospheric Physics\nGeomagnetic Phenomena\nSpace Weather\nMaster’s Thesis Research Project\n\nCourse lists reflect official transcripts (WES-evaluated). Grades and credit hours are omitted here for readability; available on request.",
-    "crumbs": [
-      "Coursework"
-    ]
-  },
-  {
-    "objectID": "grants.html",
-    "href": "grants.html",
-    "title": "Grants & Funding",
-    "section": "",
-    "text": "Grants and funded projects\n\n\n\n\n\n\n\n\n\nYears\nTitle\nFunder\nRole\nAmount\n\n\n\n\n2021–2024\nGreenhouse Gas Emissions and Mitigation in West Africa (CONCERT)\nGerman Federal Ministry of Education and Research (BMBF)\nCo-PI\n$90,000\n\n\n2013–2016\nAgri-Silviculture Impacts on Future Climate in West Africa\nGerman Federal Ministry of Education and Research (BMBF)\nPI\n$31,000\n\n\n2017–2018\nImpact of Climate Change on Tropospheric Microwave Communication in West Africa\nNational Space Research and Development Agency (NASRDA)\nPI\n$1,000\n\n\nSept–Dec 2022\nNational Evaluation of the Infrastructure and Climate Resilience Fund (ICRF)\nFederal Infrastructure and Climate Resilience Initiative\nCo-PI\n$1,000",
-    "crumbs": [
-      "Research",
-      "Grants"
-    ]
-  },
-  {
-    "objectID": "grants.html#awards-fellowships",
-    "href": "grants.html#awards-fellowships",
-    "title": "Grants & Funding",
-    "section": "Awards & fellowships",
-    "text": "Awards & fellowships\n\nWASCAL Research Fellowship, West African Science Service Center on Climate Change, 2021–2024\nGerman Federal Ministry of Education and Research (BMBF) Doctoral Scholarship, 2013–2016\nNigeria–São Tomé/Príncipe Postgraduate Scholarship Award, 2009",
-    "crumbs": [
-      "Research",
-      "Grants"
-    ]
-  },
-  {
-    "objectID": "repositories.html",
-    "href": "repositories.html",
-    "title": "Repositories",
-    "section": "",
-    "text": "Pulled live from GitHub — stars, description, and language update automatically.\n\npinnedRepos = [\n  \"Olusegun-Python-Toolkit\",\n  \"ascende-network\",\n  \"nm-app\",\n  \"conus-drought-forecasting\" \n  // add more repo names here, exactly as they appear in the GitHub URL\n]\n\n\n\n\n\n\n\nrepos = Promise.all(\n  pinnedRepos.map(name =&gt;\n    fetch(`https://api.github.com/repos/chrystali2002/${name}`).then(r =&gt; r.json())\n  )\n)\n\n\n\n\n\n\n\nhtml`${repos.map(r =&gt; `\n  &lt;div class=\"card-block\"&gt;\n    &lt;h3&gt;&lt;a href=\"${r.html_url}\" target=\"_blank\"&gt;${r.name}&lt;/a&gt;&lt;/h3&gt;\n    &lt;p&gt;${r.description ?? \"No description provided.\"}&lt;/p&gt;\n    &lt;span class=\"pill\"&gt;${r.language ?? \"—\"}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;★ ${r.stargazers_count}&lt;/span&gt;\n    &lt;span class=\"pill\"&gt;Updated ${new Date(r.updated_at).toLocaleDateString()}&lt;/span&gt;\n    ${r.homepage ? `&lt;p&gt;&lt;a href=\"${r.homepage}\"&gt;Write-up →&lt;/a&gt;&lt;/p&gt;` : \"\"}\n  &lt;/div&gt;\n`).join(\"\")}`\n\n\n\n\n\n\nIf this list doesn’t load (e.g. viewing offline), see the static project highlights instead.",
-    "crumbs": [
-      "Research",
-      "Repositories"
-    ]
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Email: olusegu3@msu.edu\nGitHub: @chrystali2002\nGoogle Scholar: Profile\nORCID: 0000-0001-7208-0095\n\nDepartment of Earth and Environmental Sciences, Michigan State University, East Lansing, MI 48824\nIf you’re reaching out about ASCENDE Network specifically, use ascende26@gmail.com instead.",
-    "crumbs": [
-      "Contact"
     ]
   },
   {
