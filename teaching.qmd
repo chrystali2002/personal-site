@@ -136,6 +136,19 @@ Environment, Food Systems & Energy Studies (CEFES) at Elizade University,
 focused on the water–climate–agriculture nexus across West Africa's Niger,
 Volta, and Senegal river basins.
 
+## Professional development in teaching
+
+::: {.columns}
+::: {.column width="22%"}
+[![](images/wt101-badge.png){fig-alt="WT 101: Welcome to Teaching badge, Michigan State University" width="160"}](https://d2l.msu.edu/d2l/awards/assertions/605152/view)
+:::
+::: {.column width="78%"}
+**WT 101: Welcome to Teaching**, Michigan State University. Digital badge
+earned through MSU's teaching-development program.
+[Verify the badge →](https://d2l.msu.edu/d2l/awards/assertions/605152/view)
+:::
+:::
+
 ## Courses I am prepared to teach and develop
 
 - **Meteorological instruments and observations.** Sensor principles for
