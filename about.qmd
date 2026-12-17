@@ -30,6 +30,26 @@ I investigate this question through a combination of climate modeling, remote se
   large-scale atmospheric datasets
 
 
+## Teaching Interests
+
+I teach observation, uncertainty, and data analysis for environmental
+decisions, from first-year physics laboratories to graduate courses in
+climate statistics. My teaching and research feed each other: the datasets,
+models, and questions I work on become the case studies my students analyze.
+See my [teaching page](teaching.qmd) for experience, philosophy, and examples.
+
+**Courses I am prepared to teach:**
+
+- **Atmospheric and climate science:** Introduction to Atmospheric Science,
+  Weather and Climate, Atmospheric Physics, Climate Change Science
+- **Observations and measurement:** Meteorological Instruments and
+  Observations, Atmospheric Measurements and Instrumentation, Environmental
+  Monitoring
+- **Water, land, and food systems:** Hydroclimatology, Sustainability and Food
+  Systems, Earth-System Science
+- **Data and geospatial methods:** Environmental Data Science, Remote Sensing,
+  GIS, Scientific Programming and Data Analysis
+
 ## Research Vision
 My long-term goal is to build an interdisciplinary research program that advances understanding of how climate variability, compound extremes, and land-surface change interact across environmental systems. I am particularly interested in developing approaches that combine Earth system science, geospatial analytics, and emerging data-driven methods to improve climate-risk assessment and support adaptation in a rapidly changing world.
  
@@ -80,8 +100,8 @@ WASCAL project. Key contributor to the WASCAL ensemble dataset published in
 :::
 
 *(Full appointment history — including NASRDA, University of Cape Town, and
-early teaching roles at FUTA and Elizade University — is available in my
-[CV](#) or on [ORCID](https://orcid.org/0000-0001-7208-0095).)*
+early teaching roles at FUTA and Elizade University — is available on my
+[ORCID](https://orcid.org/0000-0001-7208-0095) profile.)*
 
 ## Education
 
