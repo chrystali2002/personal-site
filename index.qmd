@@ -11,7 +11,7 @@ toc: false
 ![](images/myphoto.jpeg){.profile-photo}
 :::
 ::: {.column width="72%"}
-### Hi, I'm Christiana 👋
+### Hi, I'm Christiana 
 
 I am a Postdoctoral Research Scholar in the Department of Earth and
 Environmental Sciences at Michigan State University. I study how the
@@ -98,5 +98,5 @@ hangouts.
 
 
 - [Welcome to the blog](blog/posts/welcome/index.qmd) 
-- [Does correcting irrigation in satellite soil moisture improve drought forecasts?](blog/posts/irrigation-drought-forecasting/Index.qmd)
+- [Does correcting irrigation in satellite soil moisture improve drought forecasts?](blog/posts/irrigation-drought-forecasting/index.qmd)
 - [Climate-Driven Changes in Cocoa and Arabica Coffee Allocation Across West Africa](blog/posts/cocoa-coffee-west-africa/index.qmd)
