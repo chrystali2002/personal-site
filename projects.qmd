@@ -22,12 +22,3 @@ hangouts, connecting entrepreneurs, professionals, and students.
 
 [Visit the site →](https://chrystali2002.github.io/ascende-network)
 :::
-
-::: {.card-block}
-### [Next project]
-Short description. What it does, why it matters, what tech it uses.
-
-<span class="pill">Tag</span>
-
-[Link →](#)
-:::
