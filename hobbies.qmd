@@ -2,14 +2,16 @@
 title: "Hobbies"
 ---
 
+Away from models and datasets, these are the things that keep me curious,
+grounded, and energized.
+
 ## Now
 
-- **[Hobby]** — a line or two on what draws you to it, how long you've done it
-- **[Hobby]** — same
-
-## Then
-
-- **[Past hobby]** — what it was, roughly when, why it faded (or didn't, just changed form)
-- **[Past hobby]** — same
-
-*Feel free to add photos inline for any of these with `![Caption](path/to/image.jpg)`.*
+- **Hiking** — Time on the trail is where I reset. Walking through a landscape
+  also keeps me close to what I study: weather, terrain, vegetation, and the
+  way they shape one another.
+- **Singing** — Music is a way for me to express myself and connect with
+  people, and it balances the analytical side of my work.
+- **Traveling** — Meeting people and seeing new places has taught me a great
+  deal about perspective and collaboration. See where I have been on my
+  [travel page](travel.qmd).
