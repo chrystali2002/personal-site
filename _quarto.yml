@@ -43,7 +43,7 @@ website:
       - text: "Contact"
         href: contact.qmd
   page-footer:
-    left: "© {{< now year >}} Christiana F. Olusegun"
+    left: "© 2026 Christiana F. Olusegun"
     right:
       - icon: github
         href: https://github.com/chrystali2002
