@@ -2,74 +2,70 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://chrystali2002.github.io/personal-site/photos.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
   </url>
   <url>
     <loc>https://chrystali2002.github.io/personal-site/blog/index.html</loc>
-    <lastmod>2026-12-17T22:27:09.124Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/blog/posts/cocoa-coffee-west-africa/images/t.html</loc>
-    <lastmod>2026-12-17T22:27:09.135Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/blog/posts/welcome/index.html</loc>
-    <lastmod>2026-12-17T22:27:09.139Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/travel.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/index.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/research.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/contact.html</loc>
-    <lastmod>2026-12-17T22:27:09.139Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/repositories.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/grants.html</loc>
-    <lastmod>2026-12-17T22:27:09.140Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/coursework.html</loc>
-    <lastmod>2026-12-17T22:27:09.139Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/about.html</loc>
-    <lastmod>2026-12-17T22:27:09.124Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/publications.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/projects.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
-  </url>
-  <url>
-    <loc>https://chrystali2002.github.io/personal-site/hobbies.html</loc>
-    <lastmod>2026-12-17T22:27:09.140Z</lastmod>
+    <lastmod>2026-12-17T22:32:14.993Z</lastmod>
   </url>
   <url>
     <loc>https://chrystali2002.github.io/personal-site/blog/posts/irrigation-drought-forecasting/Index.html</loc>
-    <lastmod>2026-12-17T22:27:09.135Z</lastmod>
+    <lastmod>2026-12-17T22:32:15.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/hobbies.html</loc>
+    <lastmod>2026-12-17T22:32:15.003Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/projects.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/publications.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/about.html</loc>
+    <lastmod>2026-12-17T22:32:14.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/coursework.html</loc>
+    <lastmod>2026-12-17T22:32:15.003Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/grants.html</loc>
+    <lastmod>2026-12-17T22:32:15.003Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/repositories.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/contact.html</loc>
+    <lastmod>2026-12-17T22:32:15.003Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/research.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/index.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/travel.html</loc>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
+  </url>
+  <url>
+    <loc>https://chrystali2002.github.io/personal-site/blog/posts/welcome/index.html</loc>
+    <lastmod>2026-12-17T22:32:15.002Z</lastmod>
   </url>
   <url>
     <loc>https://chrystali2002.github.io/personal-site/blog/posts/cocoa-coffee-west-africa/index.html</loc>
-    <lastmod>2026-12-17T22:27:09.135Z</lastmod>
+    <lastmod>2026-12-17T22:32:14.999Z</lastmod>
   </url>
   <url>
     <loc>https://chrystali2002.github.io/personal-site/teaching.html</loc>
-    <lastmod>2026-12-17T22:27:09.141Z</lastmod>
+    <lastmod>2026-12-17T22:32:15.004Z</lastmod>
   </url>
 </urlset>
